@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: acf31f6821d9b4a4a8f85abfcf617813
+timeCreated: 1451358110
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex05/Arm.mat
+  uploadId: 173576

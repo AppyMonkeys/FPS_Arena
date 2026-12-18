@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f75817d1bda744c23857b86d97db155f
+timeCreated: 1451343447
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Chests_AC.controller
+  uploadId: 173576

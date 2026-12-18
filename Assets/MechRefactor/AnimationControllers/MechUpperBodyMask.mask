@@ -1,0 +1,263 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MechUpperBodyMask
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 0
+  - m_Path: Armature
+    m_Weight: 0
+  - m_Path: Chest02_1Final:polySurface1
+    m_Weight: 0
+  - m_Path: Chest02_2Final:polySurface1
+    m_Weight: 0
+  - m_Path: ForeArm02_Final:polySurface1
+    m_Weight: 0
+  - m_Path: Head02_Final:pSphere6
+    m_Weight: 0
+  - m_Path: Hip02_Final:polySurface1
+    m_Weight: 0
+  - m_Path: Shoulder02_Final:polySurface1
+    m_Weight: 0
+  - m_Path: Torso02_1
+    m_Weight: 0
+  - m_Path: Torso02_2
+    m_Weight: 0
+  - m_Path: Wing01_Final:polySurface1
+    m_Weight: 0
+  - m_Path: polySurface1
+    m_Weight: 0
+  - m_Path: polySurface10
+    m_Weight: 0
+  - m_Path: polySurface11
+    m_Weight: 0
+  - m_Path: polySurface12
+    m_Weight: 0
+  - m_Path: polySurface14
+    m_Weight: 0
+  - m_Path: polySurface15
+    m_Weight: 0
+  - m_Path: polySurface16
+    m_Weight: 0
+  - m_Path: polySurface17
+    m_Weight: 0
+  - m_Path: polySurface18
+    m_Weight: 0
+  - m_Path: polySurface19
+    m_Weight: 0
+  - m_Path: polySurface2
+    m_Weight: 0
+  - m_Path: polySurface20
+    m_Weight: 0
+  - m_Path: polySurface21
+    m_Weight: 0
+  - m_Path: polySurface22
+    m_Weight: 0
+  - m_Path: polySurface23
+    m_Weight: 0
+  - m_Path: polySurface24
+    m_Weight: 0
+  - m_Path: polySurface25
+    m_Weight: 0
+  - m_Path: polySurface26
+    m_Weight: 0
+  - m_Path: polySurface27
+    m_Weight: 0
+  - m_Path: polySurface28
+    m_Weight: 0
+  - m_Path: polySurface29
+    m_Weight: 0
+  - m_Path: polySurface3
+    m_Weight: 0
+  - m_Path: polySurface30
+    m_Weight: 0
+  - m_Path: polySurface31
+    m_Weight: 0
+  - m_Path: polySurface32
+    m_Weight: 0
+  - m_Path: polySurface33
+    m_Weight: 0
+  - m_Path: polySurface34
+    m_Weight: 0
+  - m_Path: polySurface35
+    m_Weight: 0
+  - m_Path: polySurface36
+    m_Weight: 0
+  - m_Path: polySurface37
+    m_Weight: 0
+  - m_Path: polySurface38
+    m_Weight: 0
+  - m_Path: polySurface39
+    m_Weight: 0
+  - m_Path: polySurface40
+    m_Weight: 0
+  - m_Path: polySurface41
+    m_Weight: 0
+  - m_Path: polySurface42
+    m_Weight: 0
+  - m_Path: polySurface43
+    m_Weight: 0
+  - m_Path: polySurface44
+    m_Weight: 0
+  - m_Path: polySurface45
+    m_Weight: 0
+  - m_Path: polySurface46
+    m_Weight: 0
+  - m_Path: polySurface47
+    m_Weight: 0
+  - m_Path: polySurface49
+    m_Weight: 0
+  - m_Path: polySurface5
+    m_Weight: 0
+  - m_Path: polySurface50
+    m_Weight: 0
+  - m_Path: polySurface51
+    m_Weight: 0
+  - m_Path: polySurface52
+    m_Weight: 0
+  - m_Path: polySurface53
+    m_Weight: 0
+  - m_Path: polySurface54
+    m_Weight: 0
+  - m_Path: polySurface55
+    m_Weight: 0
+  - m_Path: polySurface56
+    m_Weight: 0
+  - m_Path: polySurface57
+    m_Weight: 0
+  - m_Path: polySurface58
+    m_Weight: 0
+  - m_Path: polySurface59
+    m_Weight: 0
+  - m_Path: polySurface6
+    m_Weight: 0
+  - m_Path: polySurface60
+    m_Weight: 0
+  - m_Path: polySurface61
+    m_Weight: 0
+  - m_Path: polySurface62
+    m_Weight: 0
+  - m_Path: polySurface63
+    m_Weight: 0
+  - m_Path: polySurface64
+    m_Weight: 0
+  - m_Path: polySurface65
+    m_Weight: 0
+  - m_Path: polySurface66
+    m_Weight: 0
+  - m_Path: polySurface67
+    m_Weight: 0
+  - m_Path: polySurface68
+    m_Weight: 0
+  - m_Path: polySurface69
+    m_Weight: 0
+  - m_Path: polySurface7
+    m_Weight: 0
+  - m_Path: polySurface70
+    m_Weight: 0
+  - m_Path: polySurface71
+    m_Weight: 0
+  - m_Path: polySurface72
+    m_Weight: 0
+  - m_Path: polySurface73
+    m_Weight: 0
+  - m_Path: polySurface74
+    m_Weight: 0
+  - m_Path: polySurface75
+    m_Weight: 0
+  - m_Path: polySurface76
+    m_Weight: 0
+  - m_Path: polySurface77
+    m_Weight: 0
+  - m_Path: polySurface78
+    m_Weight: 0
+  - m_Path: polySurface79
+    m_Weight: 0
+  - m_Path: polySurface8
+    m_Weight: 0
+  - m_Path: polySurface80
+    m_Weight: 0
+  - m_Path: polySurface81
+    m_Weight: 0
+  - m_Path: polySurface82
+    m_Weight: 0
+  - m_Path: polySurface84
+    m_Weight: 0
+  - m_Path: polySurface85
+    m_Weight: 0
+  - m_Path: polySurface9
+    m_Weight: 0
+  - m_Path: weapons:GunEd:pPipe1
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:Neck
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:Neck/mixamorig:Head
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:Neck/mixamorig:Head/mixamorig:HeadTop_End
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:LeftShoulder
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:LeftShoulder/mixamorig:LeftArm
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:LeftShoulder/mixamorig:LeftArm/mixamorig:LeftForeArm
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:LeftShoulder/mixamorig:LeftArm/mixamorig:LeftForeArm/mixamorig:LeftHand
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:LeftShoulder/mixamorig:LeftArm/mixamorig:LeftForeArm/mixamorig:LeftHand/mixamorig:LeftHandIndex1
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:LeftShoulder/mixamorig:LeftArm/mixamorig:LeftForeArm/mixamorig:LeftHand/mixamorig:LeftHandIndex1/mixamorig:LeftHandIndex2
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:LeftShoulder/mixamorig:LeftArm/mixamorig:LeftForeArm/mixamorig:LeftHand/mixamorig:LeftHandIndex1/mixamorig:LeftHandIndex2/mixamorig:LeftHandIndex3
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:LeftShoulder/mixamorig:LeftArm/mixamorig:LeftForeArm/mixamorig:LeftHand/mixamorig:LeftHandIndex1/mixamorig:LeftHandIndex2/mixamorig:LeftHandIndex3/mixamorig:LeftHandIndex4
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:RightShoulder
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:RightShoulder/mixamorig:RightArm
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:RightShoulder/mixamorig:RightArm/mixamorig:RightForeArm
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:RightShoulder/mixamorig:RightArm/mixamorig:RightForeArm/mixamorig:RightHand
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:RightShoulder/mixamorig:RightArm/mixamorig:RightForeArm/mixamorig:RightHand/mixamorig:RightHandIndex1
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:RightShoulder/mixamorig:RightArm/mixamorig:RightForeArm/mixamorig:RightHand/mixamorig:RightHandIndex1/mixamorig:RightHandIndex2
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:RightShoulder/mixamorig:RightArm/mixamorig:RightForeArm/mixamorig:RightHand/mixamorig:RightHandIndex1/mixamorig:RightHandIndex2/mixamorig:RightHandIndex3
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:Spine/mixamorig:Spine1/mixamorig:Spine2/mixamorig:RightShoulder/mixamorig:RightArm/mixamorig:RightForeArm/mixamorig:RightHand/mixamorig:RightHandIndex1/mixamorig:RightHandIndex2/mixamorig:RightHandIndex3/mixamorig:RightHandIndex4
+    m_Weight: 1
+  - m_Path: Armature/mixamorig:Hips/mixamorig:LeftUpLeg
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:LeftUpLeg/mixamorig:LeftLeg
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:LeftUpLeg/mixamorig:LeftLeg/mixamorig:LeftFoot
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:LeftUpLeg/mixamorig:LeftLeg/mixamorig:LeftFoot/mixamorig:LeftToeBase
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:LeftUpLeg/mixamorig:LeftLeg/mixamorig:LeftFoot/mixamorig:LeftToeBase/mixamorig:LeftToe_End
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:RightUpLeg
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:RightUpLeg/mixamorig:RightLeg
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:RightUpLeg/mixamorig:RightLeg/mixamorig:RightFoot
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:RightUpLeg/mixamorig:RightLeg/mixamorig:RightFoot/mixamorig:RightToeBase
+    m_Weight: 0
+  - m_Path: Armature/mixamorig:Hips/mixamorig:RightUpLeg/mixamorig:RightLeg/mixamorig:RightFoot/mixamorig:RightToeBase/mixamorig:RightToe_End
+    m_Weight: 0

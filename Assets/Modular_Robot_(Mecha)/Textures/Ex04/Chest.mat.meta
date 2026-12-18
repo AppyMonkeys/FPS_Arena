@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dcab183b7aa97469fa77d3e69e4e464c
+timeCreated: 1451356027
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex04/Chest.mat
+  uploadId: 173576

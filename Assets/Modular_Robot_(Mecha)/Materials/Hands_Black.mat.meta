@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c7aa6eddf6be342308bbd2dfd0d847e0
+timeCreated: 1451347796
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Hands_Black.mat
+  uploadId: 173576

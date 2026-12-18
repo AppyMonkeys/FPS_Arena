@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b99737a8188564750ac0d368df8e7707
+timeCreated: 1451359358
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/ReadMe.txt
+  uploadId: 173576

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2f8f6b0d14d454459b85167523535c82
+timeCreated: 1451348022
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Hand_Joint_Black.mat
+  uploadId: 173576

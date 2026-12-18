@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 236ec336a3ddc44038146e4ae64fddcc
+timeCreated: 1451343599
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Torsos_AC.controller
+  uploadId: 173576

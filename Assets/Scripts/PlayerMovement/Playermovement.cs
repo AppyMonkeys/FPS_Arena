@@ -94,7 +94,7 @@ public class Playermovement : MonoBehaviour
         {
             state = MovementState.sliding;
             cam.DoFov(70);
-            if(OnSlope() && rb.velocity.y<0.1f)
+            if(OnSlope() && rb.linearVelocity.y<0.1f)
             {
                 desiredMoveSpeed = slideSpeed;
             }
@@ -201,9 +201,9 @@ public class Playermovement : MonoBehaviour
         SpeedControl();
         StateHandler();
         if (grounded)
-            rb.drag = groundDrag;
+            rb.linearDamping = groundDrag;
         else
-            rb.drag = 0;
+            rb.linearDamping = 0;
         
     }
 
@@ -220,7 +220,7 @@ public class Playermovement : MonoBehaviour
         if(OnSlope() && !exitingSlope)
         {
             rb.AddForce(GetSlopeMoveDirection(moveDirection) * moveSpeed * 20f, ForceMode.Force);
-            if(rb.velocity.y<0)
+            if(rb.linearVelocity.y<0)
             {
                 rb.AddForce(Vector3.down * 80f, ForceMode.Force);
             }
@@ -247,19 +247,19 @@ public class Playermovement : MonoBehaviour
         //limiting speed on slopes
         if(OnSlope() && !exitingSlope)
         {
-            if(rb.velocity.magnitude>moveSpeed)
+            if(rb.linearVelocity.magnitude>moveSpeed)
             {
-                rb.velocity = rb.velocity.normalized * moveSpeed;
+                rb.linearVelocity = rb.linearVelocity.normalized * moveSpeed;
             }
         }
         //limiting speed on ground and air
         else
         {
-            Vector3 flatVelocity = new Vector3(rb.velocity.x, 0f, rb.velocity.z);
+            Vector3 flatVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
             if (flatVelocity.magnitude > moveSpeed)
             {
                 Vector3 limitedVelocity = flatVelocity.normalized * moveSpeed;
-                rb.velocity = new Vector3(limitedVelocity.x, rb.velocity.y, limitedVelocity.z);
+                rb.linearVelocity = new Vector3(limitedVelocity.x, rb.linearVelocity.y, limitedVelocity.z);
             }
         }  
     }
@@ -267,7 +267,7 @@ public class Playermovement : MonoBehaviour
     private void Jump()
     {
         exitingSlope = true;
-        rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
+        rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
         rb.AddForce(transform.up * jumpForce, ForceMode.Impulse);
     }
 

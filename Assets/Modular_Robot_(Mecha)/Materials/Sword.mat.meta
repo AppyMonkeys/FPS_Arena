@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ab75faf42d1e94962b31208e6115bb70
+timeCreated: 1451156859
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Sword.mat
+  uploadId: 173576

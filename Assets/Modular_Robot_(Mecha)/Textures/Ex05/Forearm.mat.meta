@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a06bd04bee1ad47cd8e36d826e7fa603
+timeCreated: 1451358160
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex05/Forearm.mat
+  uploadId: 173576

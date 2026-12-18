@@ -145,7 +145,7 @@ namespace Arena {
         /// </summary>
         void ClimbingMovement()
         {
-            rb.velocity = new Vector3(rb.velocity.x, climbSpeed, rb.velocity.z);
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, climbSpeed, rb.linearVelocity.z);
         }
         void StopClimbing()
         {
@@ -166,7 +166,7 @@ namespace Arena {
             PlayerAnimator.SetBool("Holstered", true);
            
             rb.useGravity = false;
-            rb.velocity = Vector3.zero;
+            rb.linearVelocity = Vector3.zero;
             leftHandPoint = ledgeGrabArms.IK_Arm_Left_Target.transform.InverseTransformPoint(LeftRaycastPoint.position);
             rightHandPoint = ledgeGrabArms.IK_Arm_Right_Target.transform.InverseTransformPoint(RightRaycastPoint.position);
             StartCoroutine(ResetCamTilt());
@@ -227,7 +227,7 @@ namespace Arena {
         /// </summary>
         void LedgeJump()
         {
-            rb.velocity = Vector3.zero;
+            rb.linearVelocity = Vector3.zero;
             //calculates the force that needs to be applied.
             Vector3 forceToApply = Vector3.up * ledgeJumpUpForce + (-orientation.forward * ledgeJumpBackForce);
             rb.AddForce(forceToApply, ForceMode.Impulse);
@@ -236,7 +236,7 @@ namespace Arena {
         
         void ClimbUpTheLedge()
         {
-            rb.velocity = Vector3.zero;
+            rb.linearVelocity = Vector3.zero;
             Vector3 upforceToApply = Vector3.up * 15;
             rb.AddForce(upforceToApply, ForceMode.Impulse);
             Vector3 frontForceToApply = orientation.forward * 20;

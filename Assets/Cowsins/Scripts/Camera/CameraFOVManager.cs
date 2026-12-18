@@ -31,7 +31,7 @@ public class CameraFOVManager : MonoBehaviour
         else
         {
             // Running motion
-            if(movement.currentSpeed > movement.walkSpeed && player.velocity.magnitude > .2f ) cam.fieldOfView = Mathf.Lerp(cam.fieldOfView, movement.runningFOV, Time.deltaTime * movement.fadeInFOVAmount);
+            if(movement.currentSpeed > movement.walkSpeed && player.linearVelocity.magnitude > .2f ) cam.fieldOfView = Mathf.Lerp(cam.fieldOfView, movement.runningFOV, Time.deltaTime * movement.fadeInFOVAmount);
             else cam.fieldOfView = Mathf.Lerp(cam.fieldOfView, baseFOV, Time.deltaTime * movement.fadeOutFOVAmount); // if we are not wallrunning nor running, go back to normal
         }
     }

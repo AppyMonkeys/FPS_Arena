@@ -1,5 +1,5 @@
 /// <summary>
-/// This script belongs to cowsins™ as a part of the cowsins´ FPS Engine. All rights reserved. 
+/// This script belongs to cowsinsï¿½ as a part of the cowsinsï¿½ FPS Engine. All rights reserved. 
 /// </summary>
 using UnityEngine;
 
@@ -27,7 +27,7 @@ public class HeadBob : MonoBehaviour
     void Update()
     {
         if (!PlayerStats.Controllable) return;
-        if (Player.velocity.magnitude < Player.GetComponent<PlayerMovement>().walkSpeed || jumping)
+        if (Player.linearVelocity.magnitude < Player.GetComponent<PlayerMovement>().walkSpeed || jumping)
         {
             transform.localPosition = Vector3.Lerp(transform.localPosition,origPos,Time.deltaTime * 2f);
             transform.localRotation = Quaternion.Lerp(transform.localRotation, origRot, Time.deltaTime * 2f);

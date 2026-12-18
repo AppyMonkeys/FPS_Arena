@@ -3,7 +3,7 @@ using System.Collections;
 
 public class ViewPanOffset : MonoBehaviour {
 
-	RotationConstraint refConstraint; 
+	RotationConstraintCustom refConstraint; 
 //	float shiftAmount = 1f;
 
 	// Use this for initialization

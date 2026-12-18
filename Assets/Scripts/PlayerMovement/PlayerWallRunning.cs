@@ -114,7 +114,7 @@ public class PlayerWallRunning : MonoBehaviour
         pm.isWallRunning = true;
         if(!CanWallRunInfinity)
             wallRunTimer = maxWallRunTime;
-        rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
+        rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
         cam.DoFov(90);
         if (wallLeft)
             cam.DoTilt(-5f);
@@ -157,7 +157,7 @@ public class PlayerWallRunning : MonoBehaviour
 
         Vector3 forceToApply = transform.up * wallJumpUpForce + wallNormal * wallJumpSideForce;
 
-        rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
+        rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
         rb.AddForce(forceToApply, ForceMode.Impulse);
     }
 }

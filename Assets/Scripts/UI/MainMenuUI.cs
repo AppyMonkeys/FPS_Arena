@@ -39,6 +39,6 @@ public class MainMenuUI : MonoBehaviour
     {
         yield return null;
 
-        AsyncOperation asyncOperation = SceneManager.LoadSceneAsync("Play");
+        AsyncOperation asyncOperation = SceneManager.LoadSceneAsync("PlaySceneNew");
     }
 }

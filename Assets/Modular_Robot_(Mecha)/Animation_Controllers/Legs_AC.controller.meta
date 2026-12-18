@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 34c67e6f6dc604adb9e36fe6abc02258
+timeCreated: 1451343573
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Legs_AC.controller
+  uploadId: 173576

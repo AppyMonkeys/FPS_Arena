@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b90dd6ca6eff24d82bb26063d52f6faa
+timeCreated: 1451356084
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex04/Hip.mat
+  uploadId: 173576

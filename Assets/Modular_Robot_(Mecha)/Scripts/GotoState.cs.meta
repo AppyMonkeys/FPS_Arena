@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 868ba4cf4b3b849bca08c9f3610635a9
+timeCreated: 1451437714
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Scripts/GotoState.cs
+  uploadId: 173576

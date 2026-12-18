@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 61e8b4f55cee24dc9a75520e39db34a0
+timeCreated: 1451156858
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Wing02_4.mat
+  uploadId: 173576

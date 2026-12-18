@@ -2,7 +2,7 @@
 using UnityEngine;
 using System.Collections;
     
-public class RotationConstraint : MonoBehaviour {
+public class RotationConstraintCustom : MonoBehaviour {
 
     public enum ConstraintAxis{X = 0, Y = 1, Z = 2};
     public ConstraintAxis axis; // Rotation around this axis is constrained

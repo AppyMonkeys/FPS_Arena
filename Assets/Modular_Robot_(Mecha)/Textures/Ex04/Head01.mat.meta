@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 099020fb56b3a4ea889b281971c646b5
+timeCreated: 1451356056
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex04/Head01.mat
+  uploadId: 173576

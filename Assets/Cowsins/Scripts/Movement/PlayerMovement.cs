@@ -367,7 +367,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (rb.velocity.magnitude > maxSpeedAllowed) rb.velocity = Vector3.ClampMagnitude(rb.velocity, maxSpeedAllowed);
+        if (rb.linearVelocity.magnitude > maxSpeedAllowed) rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, maxSpeedAllowed);
         Stamina();
         if (canWallBounce) CheckOppositeWall();
 
@@ -377,7 +377,7 @@ public class PlayerMovement : MonoBehaviour
         if (canWallRun)
         {
             CheckWalls();
-            if (InputManager.y > 0 && (wallLeft || wallRight) && CheckHeight() && rb.velocity.magnitude > walkSpeed) WallRun();
+            if (InputManager.y > 0 && (wallLeft || wallRight) && CheckHeight() && rb.linearVelocity.magnitude > walkSpeed) WallRun();
             else StopWallRun();
         }
     }
@@ -395,7 +395,7 @@ public class PlayerMovement : MonoBehaviour
         {
             if (!canRunBackwards && InputManager.y < 0 || !canRunWhileShooting && InputManager.shooting && weapon.weapon != null)
                 currentSpeed = Mathf.MoveTowards(currentSpeed, walkSpeed, Time.deltaTime * loseSpeedDeceleration);
-            if (canRunBackwards || !canRunBackwards && Vector3.Dot(orientation.forward, rb.velocity) > 0)
+            if (canRunBackwards || !canRunBackwards && Vector3.Dot(orientation.forward, rb.linearVelocity) > 0)
             {
                 if (!canRunWhileShooting && !InputManager.shooting || canRunWhileShooting)
                 {
@@ -405,7 +405,7 @@ public class PlayerMovement : MonoBehaviour
         }
         else currentSpeed = walkSpeed;
 
-        if (rb.velocity.magnitude < .01f) currentSpeed = walkSpeed;
+        if (rb.linearVelocity.magnitude < .01f) currentSpeed = walkSpeed;
     }
 
     public void HandleSpeedLines()
@@ -413,19 +413,19 @@ public class PlayerMovement : MonoBehaviour
         // Check if we want to use speedlines. If false, return.
         if (!useSpeedLines) return;
 
-        if (rb.velocity.magnitude > minSpeedToUseSpeedLines) speedLines.Play(); // Play speedlines
+        if (rb.linearVelocity.magnitude > minSpeedToUseSpeedLines) speedLines.Play(); // Play speedlines
         else speedLines.Stop(); // Stop speedlines
 
         // HandleEmission
         var emission = speedLines.emission;
-        emission.rateOverTime = (rb.velocity.magnitude > runSpeed) ? 200 * speedLinesAmount : 70 * speedLinesAmount;
+        emission.rateOverTime = (rb.linearVelocity.magnitude > runSpeed) ? 200 * speedLinesAmount : 70 * speedLinesAmount;
     }
     public void StartCrouch()
     {
         isCrouching = true;
         currentSpeed = crouchSpeed;
 
-        if (rb.velocity.magnitude >= walkSpeed && grounded && allowSliding && !hasJumped)
+        if (rb.linearVelocity.magnitude >= walkSpeed && grounded && allowSliding && !hasJumped)
         { // Handle sliding
             events.OnSlide.Invoke(); // Invoke your own method on the moment you slid NOT WHILE YOU ARE SLIDING
                                      // Add the force on slide
@@ -516,7 +516,7 @@ public class PlayerMovement : MonoBehaviour
 
         float multiplier2 = (weapon.weapon != null) ? weapon.weapon.weightMultiplier : 1;
 
-        if (rb.velocity.magnitude < .02f) rb.velocity = Vector3.zero;
+        if (rb.linearVelocity.magnitude < .02f) rb.linearVelocity = Vector3.zero;
 
         if (!move) return;
 
@@ -530,14 +530,14 @@ public class PlayerMovement : MonoBehaviour
     public void FootSteps()
     {
         // Reset timer if conditions are met + dont play the footsteps
-        if (!grounded || rb.velocity.magnitude <= .1f)
+        if (!grounded || rb.linearVelocity.magnitude <= .1f)
         {
             stepTimer = 1 - footstepSpeed;
             return;
         }
 
         // Wait for the next time to play a sound
-        stepTimer -= Time.deltaTime * rb.velocity.magnitude / 15;
+        stepTimer -= Time.deltaTime * rb.linearVelocity.magnitude / 15;
 
         // Play the sound and reset
         if (stepTimer <= 0)
@@ -590,7 +590,7 @@ public class PlayerMovement : MonoBehaviour
         //Add jump forces
         if (wallRunning) // When we wallrun, we want to add extra side forces
         {
-            rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
             rb.AddForce(transform.up * upwardsWallJumpForce);
             rb.AddForce(wallNormal * normalWallJumpForce, ForceMode.Impulse);
         }
@@ -601,8 +601,8 @@ public class PlayerMovement : MonoBehaviour
             // Handle directional jumping
             if (!grounded && directionalJumpMethod != DirectionalJumpMethod.None && maxJumps > 1 && !wallOpposite)
             {
-                if (Vector3.Dot(rb.velocity, new Vector3(InputManager.x, 0, InputManager.y)) > .5f)
-                    rb.velocity = rb.velocity / 2;
+                if (Vector3.Dot(rb.linearVelocity, new Vector3(InputManager.x, 0, InputManager.y)) > .5f)
+                    rb.linearVelocity = rb.linearVelocity / 2;
                 if (directionalJumpMethod == DirectionalJumpMethod.InputBased) // Input based method for directional jumping
                 {
                     rb.AddForce(orientation.right * InputManager.x * directionalJumpForce, ForceMode.Impulse);
@@ -613,10 +613,10 @@ public class PlayerMovement : MonoBehaviour
             }
 
             //If jumping while falling, reset y velocity.
-            if (rb.velocity.y < 0.5f)
-                rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
-            else if (rb.velocity.y > 0)
-                rb.velocity = new Vector3(rb.velocity.x, rb.velocity.y / 2, rb.velocity.z);
+            if (rb.linearVelocity.y < 0.5f)
+                rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
+            else if (rb.linearVelocity.y > 0)
+                rb.linearVelocity = new Vector3(rb.linearVelocity.x, rb.linearVelocity.y / 2, rb.linearVelocity.z);
         }
 
         //staminaLoss
@@ -687,7 +687,7 @@ public class PlayerMovement : MonoBehaviour
         //Slow down sliding + prevent from infinite sliding
         if (InputManager.crouching)
         {
-            rb.AddForce(acceleration * Time.deltaTime * -rb.velocity.normalized * slideCounterMovement);
+            rb.AddForce(acceleration * Time.deltaTime * -rb.linearVelocity.normalized * slideCounterMovement);
             return;
         }
 
@@ -700,11 +700,11 @@ public class PlayerMovement : MonoBehaviour
 
 
         //Limit diagonal running. This will also cause a full stop if sliding fast and un-crouching, so not optimal.
-        if (Mathf.Sqrt((Mathf.Pow(rb.velocity.x, 2) + Mathf.Pow(rb.velocity.z, 2))) > currentSpeed)
+        if (Mathf.Sqrt((Mathf.Pow(rb.linearVelocity.x, 2) + Mathf.Pow(rb.linearVelocity.z, 2))) > currentSpeed)
         {
-            float fallspeed = rb.velocity.y;
-            Vector3 n = rb.velocity.normalized * currentSpeed;
-            rb.velocity = new Vector3(n.x, fallspeed, n.z);
+            float fallspeed = rb.linearVelocity.y;
+            Vector3 n = rb.linearVelocity.normalized * currentSpeed;
+            rb.linearVelocity = new Vector3(n.x, fallspeed, n.z);
         }
     }
 
@@ -716,12 +716,12 @@ public class PlayerMovement : MonoBehaviour
     public Vector2 FindVelRelativeToLook()
     {
         float lookAngle = orientation.transform.eulerAngles.y;
-        float moveAngle = Mathf.Atan2(rb.velocity.x, rb.velocity.z) * Mathf.Rad2Deg;
+        float moveAngle = Mathf.Atan2(rb.linearVelocity.x, rb.linearVelocity.z) * Mathf.Rad2Deg;
 
         float u = Mathf.DeltaAngle(lookAngle, moveAngle);
         float v = 90 - u;
 
-        float magnitue = rb.velocity.magnitude;
+        float magnitue = rb.linearVelocity.magnitude;
         float yMag = magnitue * Mathf.Cos(u * Mathf.Deg2Rad);
         float xMag = magnitue * Mathf.Cos(v * Mathf.Deg2Rad);
 
@@ -874,8 +874,8 @@ public class PlayerMovement : MonoBehaviour
 
         rb.useGravity = useGravity;
 
-        if (useGravity && rb.velocity.y < 0) rb.AddForce(transform.up * wallrunGravityCounterForce, ForceMode.Force);
-        rb.velocity = Vector3.ClampMagnitude(rb.velocity, maxWallRunSpeed);
+        if (useGravity && rb.linearVelocity.y < 0) rb.AddForce(transform.up * wallrunGravityCounterForce, ForceMode.Force);
+        rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, maxWallRunSpeed);
 
         if (!(wallRight && InputManager.x < 0) && !(wallLeft && InputManager.x > 0)) rb.AddForce(-wallNormal * 100, ForceMode.Force);
 
@@ -889,7 +889,7 @@ public class PlayerMovement : MonoBehaviour
         wallRunning = true;
         wallRunTimer = wallRunDuration;
         events.OnStartWallRun.Invoke();
-        rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
+        rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
         rb.AddForce(wallDirection, ForceMode.Impulse);
         if (resetJumpsOnWallrun) jumpCount = maxJumps;
     }

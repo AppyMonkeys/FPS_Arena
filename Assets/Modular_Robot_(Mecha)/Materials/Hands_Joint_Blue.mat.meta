@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c1f10aad1b56c414f8c2331cfc1582b6
+timeCreated: 1451347289
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Hands_Joint_Blue.mat
+  uploadId: 173576

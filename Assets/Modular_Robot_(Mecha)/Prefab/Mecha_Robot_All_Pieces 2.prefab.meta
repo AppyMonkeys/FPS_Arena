@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0c765971c7fa540789287d480428f45f
+timeCreated: 1451353522
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Prefab/Mecha_Robot_All_Pieces 2.prefab
+  uploadId: 173576

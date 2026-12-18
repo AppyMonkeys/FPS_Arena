@@ -11,7 +11,7 @@ using System.Collections;
 using System.IO.Compression;
 #if UNITY_EDITOR
 using UnityEditor;
-using UnityEditor.Experimental.SceneManagement;
+
 using UnityEditor.SceneManagement;
 #endif
 

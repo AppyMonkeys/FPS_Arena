@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: de9efb69ed8494b62918b8e30222a147
+timeCreated: 1451156858
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Shoulder03.mat
+  uploadId: 173576

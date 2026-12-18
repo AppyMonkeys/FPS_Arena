@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5aca3f7224d634746b0dc9d13860791d
+timeCreated: 1451156862
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Finger01.mat
+  uploadId: 173576

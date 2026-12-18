@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1ef4d6789d27a4a258a144db13c2ed8d
+timeCreated: 1451156862
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/HandJoint.mat
+  uploadId: 173576

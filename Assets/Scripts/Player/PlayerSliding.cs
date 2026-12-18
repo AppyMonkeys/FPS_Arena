@@ -75,7 +75,7 @@ namespace Arena
             Vector3 inputDirection = orientation.forward * keyInput.y + orientation.right * keyInput.x;
 
             //sliding normal i.e on flat planes and not on slopes
-            if (!pm.OnSlope() || rb.velocity.y > -0.1f)
+            if (!pm.OnSlope() || rb.linearVelocity.y > -0.1f)
             {
                 rb.AddForce(inputDirection.normalized * slideForce, ForceMode.Force);
                 slideTimer -= Time.deltaTime;

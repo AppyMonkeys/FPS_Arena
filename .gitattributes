@@ -1,0 +1,10 @@
+# Large binary art in Git LFS (GitHub rejects files over 100 MB).
+# Scoped to the new mech folders so files already in the repo aren't converted.
+Assets/MechRefactor/**/*.psd filter=lfs diff=lfs merge=lfs -text
+Assets/MechRefactor/**/*.blend filter=lfs diff=lfs merge=lfs -text
+Assets/MechRefactor/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/MechRefactor/**/*.FBX filter=lfs diff=lfs merge=lfs -text
+Assets/Modular_Robot_(Mecha)/**/*.psd filter=lfs diff=lfs merge=lfs -text
+Assets/Modular_Robot_(Mecha)/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/Modular_Robot_(Mecha)/**/*.FBX filter=lfs diff=lfs merge=lfs -text
+Assets/MechModel.fbx filter=lfs diff=lfs merge=lfs -text

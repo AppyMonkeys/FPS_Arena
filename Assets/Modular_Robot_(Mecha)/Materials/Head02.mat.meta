@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c8023462022e246808d924c2e134e57a
+timeCreated: 1451156859
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Head02.mat
+  uploadId: 173576

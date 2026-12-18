@@ -426,13 +426,13 @@ namespace PicaVoxel
 
                     physicMaterial.objectReferenceValue = EditorGUILayout.ObjectField("Physic Material: ",
                         physicMaterial.objectReferenceValue,
-                        typeof (PhysicMaterial),
+                        typeof (PhysicsMaterial),
                         false);
                     if (physicMaterial.objectReferenceValue != voxelObject.PhysicMaterial)
                     {
                         foreach (var o in serializedObject.targetObjects)
                         {
-                            ((Volume) o).PhysicMaterial = (PhysicMaterial) physicMaterial.objectReferenceValue;
+                            ((Volume) o).PhysicMaterial = (PhysicsMaterial) physicMaterial.objectReferenceValue;
                             ((Volume) o).CreateChunks();
                         }
                         if (isInStage) { EditorSceneManager.MarkSceneDirty(prefabStage.scene); }    

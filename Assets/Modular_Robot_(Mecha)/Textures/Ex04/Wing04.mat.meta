@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f1a9c20295b9e4d1097e5e7e96518f12
+timeCreated: 1451356162
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex04/Wing04.mat
+  uploadId: 173576

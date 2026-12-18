@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0a6e905f12c014f79a346f4c7fc2f086
+timeCreated: 1451347135
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Fingers_Blue.mat
+  uploadId: 173576

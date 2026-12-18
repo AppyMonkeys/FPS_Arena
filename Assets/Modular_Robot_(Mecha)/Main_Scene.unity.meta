@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 78b1f47c76ca945bdaf7e6ad82e8eb20
+timeCreated: 1451339981
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Main_Scene.unity
+  uploadId: 173576

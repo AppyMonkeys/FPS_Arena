@@ -66,7 +66,7 @@ public class Crosshair : MonoBehaviour
             {
                 if (player.currentSpeed == player.walkSpeed)
                 {
-                    if(player.GetComponent<Rigidbody>().velocity.magnitude < .2f) Resize(defaultSpread);
+                    if(player.GetComponent<Rigidbody>().linearVelocity.magnitude < .2f) Resize(defaultSpread);
                     else Resize(walkSpread);
                 }
 

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e7c16eccf55614469ad1caefc5ac69cc
+timeCreated: 1451343559
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Laps_AC.controller
+  uploadId: 173576

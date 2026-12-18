@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ad15441d4117c4c62b658bbc9dc5d91b
+timeCreated: 1451343464
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Feet_AC.controller
+  uploadId: 173576

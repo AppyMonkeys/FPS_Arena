@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 97f038d6785f749668f04306cfd21930
+timeCreated: 1451343511
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Weapons_AC.controller
+  uploadId: 173576

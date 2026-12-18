@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 099102e0393d349b399421c7685f355e
+timeCreated: 1451347077
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Hands_Blue.mat
+  uploadId: 173576

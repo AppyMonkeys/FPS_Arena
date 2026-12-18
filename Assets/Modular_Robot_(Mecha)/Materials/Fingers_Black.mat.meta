@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8ecb0ff414a034be8a137f10fc06c3f1
+timeCreated: 1451347860
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Fingers_Black.mat
+  uploadId: 173576

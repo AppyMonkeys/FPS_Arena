@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 67e10d0463a4040978b92674e4be58bd
+timeCreated: 1451156857
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Feet01.mat
+  uploadId: 173576

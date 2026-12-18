@@ -43,11 +43,11 @@ namespace Arena
 
         public override void OnStateEnter(Animator animator, AnimatorStateInfo stateInfo, int layerIndex)
         {
-            //We need to get the character component.
-            animParams = FindObjectOfType<AnimationParameters>();
-
-            //Get Inventory.
-            inventory = animParams.GetInventory();
+            //Get the Inventory from the animated character itself (works for any player, not just AnimationParameters).
+            if (inventory == null)
+                inventory = animator.GetComponentInChildren<Inventory>(true);
+            if (inventory == null)
+                return;
 
             //Try to get the equipped weapon's Weapon component.
             if (!(inventory.GetEquipped() is { } weaponBehaviour))

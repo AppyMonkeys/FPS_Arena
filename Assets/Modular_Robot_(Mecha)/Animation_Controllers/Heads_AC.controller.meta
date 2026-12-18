@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 93ed89b8a40b1454bb5ec6de1742d599
+timeCreated: 1451343537
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Heads_AC.controller
+  uploadId: 173576

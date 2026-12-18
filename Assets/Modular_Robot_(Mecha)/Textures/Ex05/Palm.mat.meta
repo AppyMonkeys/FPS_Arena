@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b9b4d3de1f21f4679b9538eb4bfd1fc5
+timeCreated: 1451358210
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex05/Palm.mat
+  uploadId: 173576

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 48b2bc2c90f904bf6813129b0cc0c429
+timeCreated: 1451156857
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Chest03.mat
+  uploadId: 173576

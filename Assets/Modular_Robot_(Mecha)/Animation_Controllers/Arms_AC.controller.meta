@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 10802c42e7b0647ba80052cbfeed6417
+timeCreated: 1451343425
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Arms_AC.controller
+  uploadId: 173576

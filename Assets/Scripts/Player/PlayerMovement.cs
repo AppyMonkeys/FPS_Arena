@@ -22,8 +22,8 @@ namespace Arena
         private Transform orientation;
 
         //Ref to the script that performs camera movement
-        [SerializeField]
-        private CameraLook cam;
+        //[SerializeField]
+        //private CameraLook cam;
 
         //Movement variables
         [Header("Movement")]
@@ -184,9 +184,9 @@ namespace Arena
             SpeedControl();
             StateHandler();
             if (grounded)
-                rb.drag = groundDrag;
+                rb.linearDamping = groundDrag;
             else
-                rb.drag = 0;
+                rb.linearDamping = 0;
 
         }
 
@@ -223,7 +223,7 @@ namespace Arena
             {
                 state = MovementState.sliding;
                 //cam.DoFov(70);
-                if (OnSlope() && rb.velocity.y < 0.1f)
+                if (OnSlope() && rb.linearVelocity.y < 0.1f)
                 {
                     desiredMoveSpeed = speedSliding;
                 }
@@ -324,7 +324,7 @@ namespace Arena
             if (OnSlope() && !exitingSlope)
             {
                 rb.AddForce(GetSlopeMoveDirection(moveDirection) * _MoveSpeed * 20f, ForceMode.Force);
-                if (rb.velocity.y < 0)
+                if (rb.linearVelocity.y < 0)
                 {
                     rb.AddForce(Vector3.down * 80f, ForceMode.Force);
                 }
@@ -361,19 +361,19 @@ namespace Arena
             //limiting speed on slopes
             if (OnSlope() && !exitingSlope)
             {
-                if (rb.velocity.magnitude > _MoveSpeed)
+                if (rb.linearVelocity.magnitude > _MoveSpeed)
                 {
-                    rb.velocity = rb.velocity.normalized * _MoveSpeed;
+                    rb.linearVelocity = rb.linearVelocity.normalized * _MoveSpeed;
                 }
             }
             //limiting speed on ground and air
             else
             {
-                Vector3 flatVelocity = new Vector3(rb.velocity.x, 0f, rb.velocity.z);
+                Vector3 flatVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
                 if (flatVelocity.magnitude > _MoveSpeed)
                 {
                     Vector3 limitedVelocity = flatVelocity.normalized * _MoveSpeed;
-                    rb.velocity = new Vector3(limitedVelocity.x, rb.velocity.y, limitedVelocity.z);
+                    rb.linearVelocity = new Vector3(limitedVelocity.x, rb.linearVelocity.y, limitedVelocity.z);
                 }
             }
         }
@@ -398,7 +398,7 @@ namespace Arena
             jumping = true;
             landTime = 0;
             exitingSlope = true;
-            rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
             float jf = Mathf.Sqrt(jumpHeight * -2 * (Physics.gravity.y * gravityScale));
             rb.AddForce(transform.up * jf, ForceMode.Impulse);
             Debug.Log("jump");
@@ -413,7 +413,7 @@ namespace Arena
         public void DoubleJump()
         {
 
-            rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
             float jf = Mathf.Sqrt(jumpHeight * -2 * (Physics.gravity.y * gravityScale));
 
             rb.AddForce(transform.up * jf, ForceMode.Impulse);
@@ -527,7 +527,7 @@ namespace Arena
         public float GetMultiplierSideways() => walkingMultiplierSideways;
         public float GetMultiplierBackwards() => walkingMultiplierBackwards;
         public float GetLandTime() => landTime;
-        public Vector3 GetVelocity() => rb.velocity;
+        public Vector3 GetVelocity() => rb.linearVelocity;
         public float GetPlayerHeight() => playerHeight;
         #endregion
 

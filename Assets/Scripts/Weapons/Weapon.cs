@@ -213,7 +213,7 @@ namespace Arena
                 //Spawn projectile from the projectile spawn point.
                 GameObject projectile = Instantiate(prefabProjectile, playerCam.position, Quaternion.Euler(playerCam.eulerAngles + spreadValue));
                 //Add velocity to the projectile.
-                projectile.GetComponent<Rigidbody>().velocity = projectile.transform.forward * projectileImpulse;
+                projectile.GetComponent<Rigidbody>().linearVelocity = projectile.transform.forward * projectileImpulse;
             }
         }
         /// <summary>

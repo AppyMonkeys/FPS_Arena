@@ -83,7 +83,7 @@ public class DerbyCar : MonoBehaviour
 
          
                 // Do something with the camera
-	            mainCamera.transform.localPosition = Vector3.Slerp(mainCamera.transform.localPosition, cameraStartPosition + new Vector3(steerAmount*(rigidBody.velocity.magnitude*0.1f), 0f, 0f), Time.deltaTime * 10f);
+	            mainCamera.transform.localPosition = Vector3.Slerp(mainCamera.transform.localPosition, cameraStartPosition + new Vector3(steerAmount*(rigidBody.linearVelocity.magnitude*0.1f), 0f, 0f), Time.deltaTime * 10f);
                 mainCamera.transform.localRotation = Quaternion.RotateTowards(mainCamera.transform.localRotation, Quaternion.Euler(20, 0, steerAmount*5f), Time.deltaTime * 10f);
 	        }
 	        else
@@ -128,7 +128,7 @@ public class DerbyCar : MonoBehaviour
 	            }
 
                 // If we're not moving, add to the stuck timer
-                if (rigidBody.velocity.magnitude > 1f)
+                if (rigidBody.linearVelocity.magnitude > 1f)
 	                stuckTime = 0f;
 	            else
 	                stuckTime += Time.deltaTime;

@@ -140,7 +140,7 @@ namespace Arena
             pm.canDoublJump = false;
             if (!CanWallRunInfinity)
                 wallRunTimer = maxWallRunTime;
-            rb.velocity = new Vector3(rb.velocity.x, 0, rb.velocity.z);
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
             if (wallRight)
             { 
                 //camera tilt to left
@@ -199,7 +199,7 @@ namespace Arena
 
             Vector3 forceToApply = transform.up * wallJumpUpForce + wallNormal * wallJumpSideForce;
 
-            rb.velocity = Vector3.zero;
+            rb.linearVelocity = Vector3.zero;
             rb.AddForce(forceToApply, ForceMode.Impulse);
         }
         /// <summary>

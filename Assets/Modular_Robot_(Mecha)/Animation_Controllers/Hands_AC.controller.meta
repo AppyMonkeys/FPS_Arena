@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e7ffee91713ec492dbdaa90f8c79fbd0
+timeCreated: 1451343526
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Hands_AC.controller
+  uploadId: 173576

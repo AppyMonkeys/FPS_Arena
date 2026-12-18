@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6555f18ca4eb14ca3ab035266d7e36b6
+timeCreated: 1451156860
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Leg02_1.mat
+  uploadId: 173576

@@ -1,0 +1,1051 @@
+fileFormatVersion: 2
+guid: 49ae462388294b1c9b001c05dca3dd88
+ModelImporter:
+  serializedVersion: 24000
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Robot_Pistol_Walk' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'mixamorig:Neck' has translation animation
+      that will be discarded.\n\t'mixamorig:LeftArm' has translation animation that
+      will be discarded.\n\t'mixamorig:LeftHand' has translation animation that will
+      be discarded.\n\t'mixamorig:LeftHandIndex2' has translation animation that
+      will be discarded.\n\t'mixamorig:RightArm' has translation animation that will
+      be discarded.\n\t'mixamorig:RightLeg' has translation animation that will be
+      discarded.\n\t'mixamorig:RightFoot' has translation animation that will be
+      discarded.\n\nClip 'Robot_Flying' has import animation warnings that might
+      lower retargeting quality:\nNote: Activate translation DOF on avatar to improve
+      retargeting quality.\n\t'mixamorig:Neck' has translation animation that will
+      be discarded.\n\nClip 'Robot_Dying' has import animation warnings that might
+      lower retargeting quality:\nNote: Activate translation DOF on avatar to improve
+      retargeting quality.\n\t'mixamorig:RightForeArm' has translation animation
+      that will be discarded.\n\t'mixamorig:RightHand' has translation animation
+      that will be discarded.\n\nClip 'Robot_Jump' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'mixamorig:LeftHandIndex2' has translation
+      animation that will be discarded.\n\t'mixamorig:RightHand' has translation
+      animation that will be discarded.\n\nClip 'Robot_Shooting' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'mixamorig:RightHand' has
+      translation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Robot_Tpose
+      takeName: Robot_Tpose
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 19
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_Walk
+      takeName: Robot_Walk
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 31
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_Pistol_Walk
+      takeName: Robot_Pistol_Walk
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 24
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_Idle
+      takeName: Robot_Idle
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 59
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_Run
+      takeName: Robot_Run
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 21
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_Flying
+      takeName: Robot_Flying
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 79
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_Dying
+      takeName: Robot_Dying
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 138
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Jump
+      takeName: Robot_Jump
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 52
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: JumpLand
+      takeName: Robot_Jump
+      internalID: 0
+      firstFrame: 53
+      lastFrame: 95
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_Shooting
+      takeName: Robot_Shooting
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 35
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Robot_Mixamo_Animations_JumpSplit(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Armature
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 1.9535934e-15, y: 0.00000006657903, z: 0.000000029802319, w: 1}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: mixamorig:Hips
+      parentName: Armature
+      position: {x: -0.11081868, y: 1256.84, z: -27.12486}
+      rotation: {x: 0.0000020005377, y: -0.000015135905, z: 0.00046856178, w: 0.9999999}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Spine
+      parentName: mixamorig:Hips
+      position: {x: 0.0000000012805685, y: 102.835915, z: 3.1506684}
+      rotation: {x: 0.015311506, y: 0.000007958538, z: -0.0004687387, w: 0.9998827}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: mixamorig:Spine1
+      parentName: mixamorig:Spine
+      position: {x: 0.0000000011437704, y: 120.0316, z: 1.1144152e-10}
+      rotation: {x: 0.0000000121071935, y: -5.3258054e-11, z: -0.0000000034753376, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Spine2
+      parentName: mixamorig:Spine1
+      position: {x: -0.000000010266753, y: 137.17905, z: 0.000003814831}
+      rotation: {x: -0.0000000121071935, y: 5.3236283e-11, z: 0.0000000034760201, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Neck
+      parentName: mixamorig:Spine2
+      position: {x: 0.0000000016924555, y: 154.32646, z: -0.00000476826}
+      rotation: {x: 0.25798532, y: -0.000000016375605, z: -0.000000009683941, w: 0.96614885}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:Head
+      parentName: mixamorig:Neck
+      position: {x: -0.000000018634498, y: 89.52771, z: -147.36296}
+      rotation: {x: -6.1374738e-21, y: 1.4470568e-20, z: 1.0748954e-21, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: mixamorig:HeadTop_End
+      parentName: mixamorig:Head
+      position: {x: 0.0000000017533921, y: 208.75977, z: -343.61902}
+      rotation: {x: -6.1374738e-21, y: 1.4470568e-20, z: 1.0748954e-21, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: mixamorig:LeftShoulder
+      parentName: mixamorig:Spine2
+      position: {x: -90.54225, y: 137.10304, z: -0.40247244}
+      rotation: {x: 0.4654892, y: -0.53201807, z: 0.47228757, w: 0.52651787}
+      scale: {x: 1.0000001, y: 1, z: 1.0000002}
+    - name: mixamorig:LeftArm
+      parentName: mixamorig:LeftShoulder
+      position: {x: -0.00000047683716, y: 214.782, z: -0.000093221664}
+      rotation: {x: 0.060193792, y: -0.027156822, z: -0.007750207, w: 0.9977871}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.9999998}
+    - name: mixamorig:LeftForeArm
+      parentName: mixamorig:LeftArm
+      position: {x: 0.000005686001, y: 404.6924, z: 0.00013045967}
+      rotation: {x: 0.00000059727705, y: -0.28353912, z: 0.00000058741057, w: 0.95896065}
+      scale: {x: 0.99999976, y: 1, z: 1}
+    - name: mixamorig:LeftHand
+      parentName: mixamorig:LeftForeArm
+      position: {x: -0.00001605833, y: 308.5046, z: 0.0001056632}
+      rotation: {x: -0.00000029780261, y: 0.78847533, z: 0.00000034549922, w: 0.61506635}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: mixamorig:LeftHandIndex1
+      parentName: mixamorig:LeftHand
+      position: {x: 0.00008805189, y: 46.80131, z: -0.000018430525}
+      rotation: {x: 0.0000017410372, y: 0.9999584, z: 0.00000035075595, w: 0.009121067}
+      scale: {x: 0.9999999, y: 0.9999994, z: 0.9999996}
+    - name: mixamorig:LeftHandIndex2
+      parentName: mixamorig:LeftHandIndex1
+      position: {x: -0.00010561291, y: 54.478718, z: 0.000026270049}
+      rotation: {x: 0.20459649, y: -0.0000018608422, z: 0.13162203, w: 0.9699567}
+      scale: {x: 0.9999998, y: 1, z: 1}
+    - name: mixamorig:LeftHandIndex3
+      parentName: mixamorig:LeftHandIndex2
+      position: {x: 18.835505, y: 65.03539, z: -29.278164}
+      rotation: {x: -0.011322941, y: 0.15069075, z: 0.3274459, w: 0.9327075}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: mixamorig:LeftHandIndex4
+      parentName: mixamorig:LeftHandIndex3
+      position: {x: 44.13012, y: 26.547295, z: -10.691225}
+      rotation: {x: -0.000000011175874, y: 0.000000100582845, z: 0.00000003899914, w: 1}
+      scale: {x: 0.99999976, y: 0.9999998, z: 0.99999994}
+    - name: mixamorig:RightShoulder
+      parentName: mixamorig:Spine2
+      position: {x: 90.54226, y: 137.15999, z: 1.456089}
+      rotation: {x: 0.47091872, y: 0.5292041, z: -0.4665893, w: 0.52959716}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: mixamorig:RightArm
+      parentName: mixamorig:RightShoulder
+      position: {x: -0.000006914139, y: 214.78201, z: 0.000015854836}
+      rotation: {x: 0.06068516, y: 0.022777991, z: -0.0008570511, w: 0.9978967}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: mixamorig:RightForeArm
+      parentName: mixamorig:RightArm
+      position: {x: -0.0000144874575, y: 402.26782, z: 0.00018859818}
+      rotation: {x: -0.00000018008903, y: 0.06267842, z: 0.00000026884564, w: 0.99803376}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1.0000001}
+    - name: mixamorig:RightHand
+      parentName: mixamorig:RightForeArm
+      position: {x: -0.000016087637, y: 524.0542, z: -0.000043405453}
+      rotation: {x: -0.00000008658538, y: -0.8406397, z: -0.00000007796985, w: 0.54159474}
+      scale: {x: 1.0000001, y: 1, z: 0.99999994}
+    - name: mixamorig:RightHandIndex1
+      parentName: mixamorig:RightHand
+      position: {x: 0.0001409445, y: 405.1074, z: 0.0000207118}
+      rotation: {x: 0.0000006139924, y: 0.0013493542, z: -0.00000022646563, w: 0.9999991}
+      scale: {x: 0.99999964, y: 0.99999994, z: 0.99999976}
+    - name: mixamorig:RightHandIndex2
+      parentName: mixamorig:RightHandIndex1
+      position: {x: -0.0000155163, y: 113.93874, z: 0.000031457283}
+      rotation: {x: -0.007170724, y: -0.0000000467221, z: -0.009356005, w: 0.99993056}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1.0000001}
+    - name: mixamorig:RightHandIndex3
+      parentName: mixamorig:RightHandIndex2
+      position: {x: -3.2069325, y: 171.35701, z: 2.4579105}
+      rotation: {x: 0.0062950808, y: 0.00016417938, z: -0.0032340495, w: 0.99997497}
+      scale: {x: 0.99999976, y: 0.99999976, z: 0.9999999}
+    - name: mixamorig:RightHandIndex4
+      parentName: mixamorig:RightHandIndex3
+      position: {x: -4.293087, y: 170.43504, z: 0.29776263}
+      rotation: {x: -0.000000033818644, y: 8.112691e-10, z: -0.0000000049913056, w: 1}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000002}
+    - name: mixamorig:LeftUpLeg
+      parentName: mixamorig:Hips
+      position: {x: -176.03987, y: -59.84597, z: 25.263895}
+      rotation: {x: -0.008263709, y: 0.03449903, z: 0.99918085, w: 0.019472567}
+      scale: {x: 1.0000026, y: 0.99999994, z: 1.0000004}
+    - name: mixamorig:LeftLeg
+      parentName: mixamorig:LeftUpLeg
+      position: {x: -0.000001013279, y: 480.67368, z: 0.0000076293945}
+      rotation: {x: -0.1009182, y: -0.004073556, z: 0.036660835, w: 0.9942107}
+      scale: {x: 0.99999994, y: 0.9999997, z: 0.9999998}
+    - name: mixamorig:LeftFoot
+      parentName: mixamorig:LeftLeg
+      position: {x: 0.0000055134296, y: 496.6963, z: 0.0000044107437}
+      rotation: {x: 0.41361257, y: 0.044107564, z: -0.11078755, w: 0.9026103}
+      scale: {x: 0.99999976, y: 0.9999999, z: 1}
+    - name: mixamorig:LeftToeBase
+      parentName: mixamorig:LeftFoot
+      position: {x: 0.00001300592, y: 259.8112, z: -0.000004403293}
+      rotation: {x: 0.42905843, y: 0.015278064, z: -0.007258422, w: 0.9031184}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1}
+    - name: mixamorig:LeftToe_End
+      parentName: mixamorig:LeftToeBase
+      position: {x: -0.0000039339066, y: 124.63893, z: 0.0000009536743}
+      rotation: {x: -0.000000047497444, y: 0.00000016356348, z: -0.00000023527535, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: mixamorig:RightUpLeg
+      parentName: mixamorig:Hips
+      position: {x: 176.03986, y: -59.845963, z: 23.760668}
+      rotation: {x: 0.009279291, y: 0.073668435, z: 0.99706995, w: -0.01839739}
+      scale: {x: 0.99999565, y: 0.9999999, z: 0.9999992}
+    - name: mixamorig:RightLeg
+      parentName: mixamorig:RightUpLeg
+      position: {x: -0.000018715858, y: 480.77798, z: 0.000005722046}
+      rotation: {x: -0.17408176, y: 0.005239244, z: -0.03550796, w: 0.9840769}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: mixamorig:RightFoot
+      parentName: mixamorig:RightLeg
+      position: {x: -0.000003993511, y: 507.02975, z: 0.00000834465}
+      rotation: {x: 0.47289777, y: -0.026833706, z: 0.11125238, w: 0.8736536}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: mixamorig:RightToeBase
+      parentName: mixamorig:RightFoot
+      position: {x: 0.0000057183206, y: 276.97113, z: 0.000002965331}
+      rotation: {x: 0.39731446, y: -0.033184715, z: 0.0143787265, w: 0.9169696}
+      scale: {x: 0.99999976, y: 1, z: 1.0000001}
+    - name: mixamorig:RightToe_End
+      parentName: mixamorig:RightToeBase
+      position: {x: -0.0000113248825, y: 129.07265, z: -0.0000014305115}
+      rotation: {x: -0.00000043632465, y: -0.00000005343463, z: -0.00000017601995, w: 1}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1}
+    - name: Chest02_1Final:polySurface1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -0.0007791095, y: 4.2039523, z: -0.33376902}
+      rotation: {x: 0.00000026027428, y: 0.0000000218557, z: 0.000000014901159, w: 1}
+      scale: {x: 0.010000001, y: 0.01, z: 0.01}
+    - name: Chest02_2Final:polySurface1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -0.016499678, y: 4.965309, z: 0.19074044}
+      rotation: {x: 0.00000026027428, y: 0.0000000218557, z: 0.000000014901159, w: 1}
+      scale: {x: 0.010000001, y: 0.01, z: 0.01}
+    - name: ForeArm02_Final:polySurface1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.73185, y: 0.42949495, z: -0.28526327}
+      rotation: {x: -0.15190935, y: 0.019660005, z: -0.049249876, w: 0.9869709}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: Head02_Final:pSphere6
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 0.00021910665, y: 7.9790916, z: 0.37448347}
+      rotation: {x: 0.00000026027428, y: 0.000000021855694, z: -5.657859e-15, w: 1}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: Hip02_Final:polySurface1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -0.00000008230792, y: 0.00000031828876, z: 0.00000013262029}
+      rotation: {x: 0.00000026027428, y: 0.000000021855694, z: -5.657859e-15, w: 1}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: Shoulder02_Final:polySurface1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.209333, y: 4.892001, z: -0.09255816}
+      rotation: {x: 0.11314139, y: 0.0060082953, z: -0.052687433, w: 0.9921628}
+      scale: {x: 0.01, y: 0.01, z: 0.009999999}
+    - name: Torso02_1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -0.0038309097, y: 1.6259158, z: 0.038573824}
+      rotation: {x: 0.00000026027428, y: 0.000000021855694, z: -5.657859e-15, w: 1}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: Torso02_2
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 0.0013339913, y: 3.0435748, z: 0.038573474}
+      rotation: {x: 0.00000026027428, y: 0.0000000218557, z: 0.000000014901159, w: 1}
+      scale: {x: 0.010000001, y: 0.01, z: 0.01}
+    - name: Wing01_Final:polySurface1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -3.7188234, y: 1.6546298, z: -3.7139049}
+      rotation: {x: -0.0000001475224, y: -0.00000015874379, z: -0.7071068, w: 0.7071068}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.913036, y: -1.4652435, z: 0.3598967}
+      rotation: {x: -0.15190935, y: 0.019660005, z: -0.049249876, w: 0.9869709}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface10
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 3.5145519, y: -10.672335, z: -0.028120998}
+      rotation: {x: 0.0000016359114, y: 0.24324122, z: -0.0000004275902, w: 0.9699658}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface11
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.431774, y: 3.1621914, z: -0.52543545}
+      rotation: {x: 0.113141276, y: 0.006008246, z: -0.052687395, w: 0.9921628}
+      scale: {x: 0.01, y: 0.009999999, z: 0.010000001}
+    - name: polySurface12
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.584137, y: 1.8663043, z: -0.7620711}
+      rotation: {x: -0.15190935, y: 0.019660005, z: -0.049249876, w: 0.9869709}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface14
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.9582324, y: -2.2642808, z: 0.47837833}
+      rotation: {x: -0.14753556, y: 0.03855303, z: 0.096667826, w: 0.9835661}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface15
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.980104, y: -2.294713, z: 0.20962468}
+      rotation: {x: -0.14754933, y: 0.038298454, z: 0.09670098, w: 0.98357075}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface16
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.8377566, y: -2.5801022, z: 0.29172596}
+      rotation: {x: -0.1278109, y: 0.08307703, z: 0.40337, w: 0.9022501}
+      scale: {x: 0.01, y: 0.01, z: 0.009999999}
+    - name: polySurface17
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.5543103, y: -2.720456, z: 0.321627}
+      rotation: {x: -0.10410046, y: 0.1113576, z: 0.60837555, w: 0.77887213}
+      scale: {x: 0.01, y: 0.009999998, z: 0.009999999}
+    - name: polySurface18
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.7542605, y: -2.5903041, z: 0.57003963}
+      rotation: {x: -0.12771817, y: 0.08331439, z: 0.40333703, w: 0.90225613}
+      scale: {x: 0.01, y: 0.01, z: 0.009999999}
+    - name: polySurface19
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.743272, y: -2.540698, z: 0.8229351}
+      rotation: {x: -0.12763101, y: 0.083537646, z: 0.4033053, w: 0.902262}
+      scale: {x: 0.009999999, y: 0.009999998, z: 0.01}
+    - name: polySurface2
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.986278, y: -2.0592988, z: 0.5558288}
+      rotation: {x: -0.15190935, y: 0.019660005, z: -0.049249876, w: 0.9869709}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface20
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.44939, y: -2.7007592, z: 0.58939475}
+      rotation: {x: -0.10395342, y: 0.11156566, z: 0.608345, w: 0.77888584}
+      scale: {x: 0.009999999, y: 0.009999999, z: 0.009999999}
+    - name: polySurface21
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.753595, y: -2.4216483, z: 1.0373725}
+      rotation: {x: -0.1277815, y: 0.08315218, z: 0.4033594, w: 0.9022521}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface22
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.497934, y: -2.5160766, z: 1.054258}
+      rotation: {x: -0.104053654, y: 0.111423716, z: 0.6083658, w: 0.77887654}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface23
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.42557, y: -2.659905, z: 0.84188217}
+      rotation: {x: -0.10381508, y: 0.11176145, z: 0.60831565, w: 0.77889913}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface24
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.9032226, y: -2.2975316, z: 1.0139799}
+      rotation: {x: -0.1277815, y: 0.08315218, z: 0.4033594, w: 0.9022521}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface25
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.6264052, y: -2.4873645, z: 1.0596068}
+      rotation: {x: -0.104053654, y: 0.111423716, z: 0.6083658, w: 0.77887654}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface26
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.935589, y: -2.382772, z: 0.7825036}
+      rotation: {x: -0.12763101, y: 0.083537646, z: 0.4033053, w: 0.902262}
+      scale: {x: 0.009999999, y: 0.009999998, z: 0.01}
+    - name: polySurface27
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.5715604, y: -2.6287496, z: 0.84105515}
+      rotation: {x: -0.10381508, y: 0.11176145, z: 0.60831565, w: 0.77889913}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface28
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.920689, y: -2.4539056, z: 0.53708297}
+      rotation: {x: -0.12771817, y: 0.08331439, z: 0.40333703, w: 0.90225613}
+      scale: {x: 0.01, y: 0.01, z: 0.009999999}
+    - name: polySurface29
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.6010423, y: -2.6682973, z: 0.5881534}
+      rotation: {x: -0.10395342, y: 0.11156566, z: 0.608345, w: 0.77888584}
+      scale: {x: 0.009999999, y: 0.009999999, z: 0.009999999}
+    - name: polySurface3
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 3.0880916, y: -8.689669, z: -0.2598499}
+      rotation: {x: 0.059467833, y: 0.2517764, z: 0.06942965, w: 0.96345824}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface30
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.9884634, y: -2.4578407, z: 0.26033798}
+      rotation: {x: -0.1278109, y: 0.08307703, z: 0.40337, w: 0.9022501}
+      scale: {x: 0.01, y: 0.01, z: 0.009999999}
+    - name: polySurface31
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.7373037, y: -2.6809163, z: 0.3176465}
+      rotation: {x: -0.10410046, y: 0.1113576, z: 0.60837555, w: 0.77887213}
+      scale: {x: 0.01, y: 0.009999998, z: 0.009999999}
+    - name: polySurface32
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.9464917, y: -2.187939, z: 0.7229824}
+      rotation: {x: -0.14752363, y: 0.038792618, z: 0.096636064, w: 0.9835616}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface33
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.9359193, y: -2.1167443, z: 0.95116943}
+      rotation: {x: -0.14754298, y: 0.038379338, z: 0.096690424, w: 0.98356956}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface34
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.7145095, y: -1.1513336, z: 0.7980217}
+      rotation: {x: 0.26096815, y: 0.8586401, z: -0.045175634, w: 0.43885306}
+      scale: {x: 0.01, y: 0.010000001, z: 0.01}
+    - name: polySurface35
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.6096725, y: -1.2375778, z: 0.9771292}
+      rotation: {x: -0.1310862, y: 0.55853206, z: 0.07606798, w: 0.8155195}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface36
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.438758, y: -1.3590323, z: 1.040663}
+      rotation: {x: -0.1310862, y: 0.55853206, z: 0.07606798, w: 0.8155195}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface37
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.2936916, y: -1.4410123, z: 1.0828826}
+      rotation: {x: -0.02080645, y: 0.73091674, z: 0.22065772, w: 0.645475}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface38
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.1735086, y: -1.5127624, z: 1.0366377}
+      rotation: {x: -0.02080645, y: 0.73091674, z: 0.22065772, w: 0.645475}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface39
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 4.2606053, y: 4.8948345, z: -0.055944446}
+      rotation: {x: 0.067240894, y: 0.007876734, z: 0.11608007, w: 0.9909299}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface40
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -3.3333833, y: -5.231942, z: 0.8927129}
+      rotation: {x: 0.012780918, y: -0.29380172, z: -0.08792001, w: 0.9517286}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface41
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -2.9591613, y: -6.1827416, z: 0.048732474}
+      rotation: {x: 0.012780918, y: -0.29380172, z: -0.08792001, w: 0.9517286}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface42
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -3.4978216, y: -8.688103, z: 0.047379144}
+      rotation: {x: 0.012780918, y: -0.29380172, z: -0.08792001, w: 0.9517286}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface43
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -2.791916, y: -4.440442, z: 0.35192385}
+      rotation: {x: 0.012780918, y: -0.29380172, z: -0.08792001, w: 0.9517286}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface44
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -3.790074, y: -10.059927, z: -0.039782424}
+      rotation: {x: 0.0000015488304, y: -0.287687, z: 0.00000051385126, w: 0.9577245}
+      scale: {x: 0.010000001, y: 0.01, z: 0.01}
+    - name: polySurface45
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -3.3047838, y: -9.798957, z: -0.8168947}
+      rotation: {x: 0.0000015488304, y: -0.287687, z: 0.00000051385126, w: 0.9577245}
+      scale: {x: 0.010000001, y: 0.01, z: 0.01}
+    - name: polySurface46
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.240082, y: -9.841523, z: 0.67700934}
+      rotation: {x: 0.0000015488304, y: -0.287687, z: 0.00000051385126, w: 0.9577245}
+      scale: {x: 0.010000001, y: 0.01, z: 0.01}
+    - name: polySurface47
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -4.060593, y: -10.6723385, z: 0.37604693}
+      rotation: {x: 0.0000015488304, y: -0.287687, z: 0.00000051385126, w: 0.9577245}
+      scale: {x: 0.010000001, y: 0.01, z: 0.01}
+    - name: polySurface49
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -2.212249, y: -2.3100665, z: 0.17578143}
+      rotation: {x: -0.078994535, y: -0.28396168, z: -0.11582387, w: 0.94853073}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface5
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 2.6258605, y: -4.4429765, z: 0.36112383}
+      rotation: {x: 0.059467833, y: 0.2517764, z: 0.06942965, w: 0.96345824}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface50
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: -3.8892767, y: 6.2007275, z: -3.1252947}
+      rotation: {x: -0.00000015264176, y: -0.00000015362443, z: -0.7071068, w: 0.7071068}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface51
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.8588977, y: -1.3608569, z: 0.60011137}
+      rotation: {x: -0.14382581, y: -0.010010164, z: 0.1613016, w: 0.97631747}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface52
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.070348, y: -1.9248573, z: 0.78409207}
+      rotation: {x: -0.14382581, y: -0.010010164, z: 0.1613016, w: 0.97631747}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface53
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.0184817, y: -2.2484643, z: 1.0025581}
+      rotation: {x: -0.12172343, y: -0.07576967, z: -0.3490821, w: 0.92605835}
+      scale: {x: 0.009999999, y: 0.009999999, z: 0.01}
+    - name: polySurface54
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.678851, y: -2.4970157, z: 1.0551027}
+      rotation: {x: -0.078967735, y: -0.11967344, z: -0.7038654, w: 0.69571257}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface55
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.0090923, y: -2.3183775, z: 0.75698924}
+      rotation: {x: -0.1218987, y: -0.07538089, z: -0.349134, w: 0.9260475}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface56
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.7103467, y: -2.534152, z: 0.8026574}
+      rotation: {x: -0.07928931, y: -0.11939332, z: -0.70390797, w: 0.695681}
+      scale: {x: 0.009999999, y: 0.009999998, z: 0.009999999}
+    - name: polySurface57
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.072548, y: -2.3116279, z: 0.47891694}
+      rotation: {x: -0.12208432, y: -0.07496853, z: -0.34918803, w: 0.9260361}
+      scale: {x: 0.009999999, y: 0.01, z: 0.010000002}
+    - name: polySurface58
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.85009, y: -2.568217, z: 0.5409962}
+      rotation: {x: -0.07963018, y: -0.11909628, z: -0.7039524, w: 0.69564813}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface59
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.0340104, y: -2.0564284, z: 0.9484704}
+      rotation: {x: -0.13710718, y: -0.041942872, z: -0.09936788, w: 0.9846667}
+      scale: {x: 0.009999999, y: 0.009999999, z: 0.009999999}
+    - name: polySurface6
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 2.1276672, y: -2.3321273, z: 0.18368895}
+      rotation: {x: -0.070411585, y: 0.24017662, z: 0.102601096, w: 0.96272033}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface60
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.047289, y: -2.127884, z: 0.702493}
+      rotation: {x: -0.1371764, y: -0.04152208, z: -0.09942061, w: 0.98466957}
+      scale: {x: 0.009999999, y: 0.009999999, z: 0.01}
+    - name: polySurface61
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.0704217, y: -2.153124, z: 0.433387}
+      rotation: {x: -0.13724723, y: -0.041076258, z: -0.099475875, w: 0.9846728}
+      scale: {x: 0.01, y: 0.009999998, z: 0.01}
+    - name: polySurface62
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.9379215, y: -2.450899, z: 0.51245284}
+      rotation: {x: -0.12208432, y: -0.07496853, z: -0.34918803, w: 0.9260361}
+      scale: {x: 0.009999999, y: 0.01, z: 0.010000002}
+    - name: polySurface63
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.663283, y: -2.5623062, z: 0.5294566}
+      rotation: {x: -0.07963018, y: -0.11909628, z: -0.7039524, w: 0.69564813}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface64
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.8605337, y: -2.4735458, z: 0.79223675}
+      rotation: {x: -0.1218987, y: -0.07538089, z: -0.349134, w: 0.9260475}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface65
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.846918, y: -2.4281244, z: 1.045566}
+      rotation: {x: -0.12172343, y: -0.07576967, z: -0.3490821, w: 0.92605835}
+      scale: {x: 0.009999999, y: 0.009999999, z: 0.01}
+    - name: polySurface66
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.555782, y: -2.5289261, z: 0.7909963}
+      rotation: {x: -0.07928931, y: -0.11939332, z: -0.70390797, w: 0.695681}
+      scale: {x: 0.009999999, y: 0.009999998, z: 0.009999999}
+    - name: polySurface67
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 3.0714836, y: -5.311757, z: 0.8697996}
+      rotation: {x: 0.059467833, y: 0.2517764, z: 0.06942965, w: 0.96345824}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface68
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 2.7082038, y: -6.161768, z: -0.07987039}
+      rotation: {x: 0.059467833, y: 0.2517764, z: 0.06942965, w: 0.96345824}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface69
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.530114, y: -2.4919007, z: 1.0434592}
+      rotation: {x: -0.078967735, y: -0.11967344, z: -0.7038654, w: 0.69571257}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface7
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 3.2834702, y: -10.059925, z: -0.467093}
+      rotation: {x: 0.0000016359114, y: 0.24324122, z: -0.0000004275902, w: 0.9699658}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface70
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.0223007, y: -1.9897138, z: 1.1780013}
+      rotation: {x: -0.13722897, y: -0.041216724, z: -0.09945871, w: 0.98467124}
+      scale: {x: 0.009999999, y: 0.009999999, z: 0.009999999}
+    - name: polySurface71
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.988427, y: -2.170967, z: 1.2366669}
+      rotation: {x: -0.12202559, y: -0.07509898, z: -0.34917122, w: 0.92603964}
+      scale: {x: 0.009999999, y: 0.01, z: 0.009999999}
+    - name: polySurface72
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.854857, y: -2.3118627, z: 1.2621363}
+      rotation: {x: -0.12202559, y: -0.07509898, z: -0.34917122, w: 0.92603964}
+      scale: {x: 0.009999999, y: 0.01, z: 0.009999999}
+    - name: polySurface73
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.730498, y: -2.364541, z: 1.2783841}
+      rotation: {x: -0.07952235, y: -0.11919023, z: -0.7039385, w: 0.6956583}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface74
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.599802, y: -2.3611345, z: 1.2621142}
+      rotation: {x: -0.07952235, y: -0.11919023, z: -0.7039385, w: 0.6956583}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    - name: polySurface75
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.758482, y: -1.0951378, z: 1.0595142}
+      rotation: {x: 0.71215713, y: -0.07911105, z: 0.63281876, w: -0.29345226}
+      scale: {x: 0.009999998, y: 0.009999997, z: 0.009999999}
+    - name: polySurface76
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.802755, y: -1.1930645, z: 1.2443662}
+      rotation: {x: -0.14382581, y: -0.010010167, z: 0.16130161, w: 0.97631747}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface77
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.841254, y: -1.3110857, z: 1.4248883}
+      rotation: {x: -0.14382581, y: -0.010010167, z: 0.16130161, w: 0.97631747}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface78
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.8764477, y: -1.385329, z: 1.5696685}
+      rotation: {x: -0.14382581, y: -0.010010217, z: 0.16130155, w: 0.97631747}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface79
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.9012046, y: -1.4674957, z: 1.6895269}
+      rotation: {x: -0.14382581, y: -0.010010217, z: 0.16130155, w: 0.97631747}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface8
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 2.871797, y: -9.798952, z: -1.2855883}
+      rotation: {x: 0.0000016359114, y: 0.24324122, z: -0.0000004275902, w: 0.9699658}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: polySurface80
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.3650804, y: 0.48109984, z: -0.0098097725}
+      rotation: {x: -0.14319462, y: -0.016774217, z: 0.11513146, w: 0.98283195}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface81
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 5.0196896, y: 1.8918872, z: -0.46144128}
+      rotation: {x: -0.14319462, y: -0.016774217, z: 0.11513146, w: 0.98283195}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface82
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 4.702455, y: 3.1748288, z: -0.33063406}
+      rotation: {x: 0.06724095, y: 0.0078767445, z: 0.11608013, w: 0.9909299}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: polySurface84
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 3.889715, y: 6.200726, z: -3.1252959}
+      rotation: {x: -0.0000001531331, y: -0.0000001531331, z: -0.7071068, w: 0.7071068}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface85
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 3.7192616, y: 1.6546298, z: -3.7139049}
+      rotation: {x: -0.00000015875482, y: -0.00000014751139, z: -0.7071068, w: 0.7071068}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: polySurface9
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 3.6655657, y: -9.841523, z: 0.2880898}
+      rotation: {x: 0.0000016359114, y: 0.24324122, z: -0.0000004275902, w: 0.9699658}
+      scale: {x: 0.01, y: 0.009999999, z: 0.01}
+    - name: weapons:GunEd:pPipe1
+      parentName: Robot_Mixamo_Animations_JumpSplit(Clone)
+      position: {x: 6.1476254, y: -3.5943635, z: 4.0326686}
+      rotation: {x: -0.14382581, y: -0.010010164, z: 0.1613016, w: 0.97631747}
+      scale: {x: 0.009999999, y: 0.01, z: 0.01}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: mixamorig:Hips
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

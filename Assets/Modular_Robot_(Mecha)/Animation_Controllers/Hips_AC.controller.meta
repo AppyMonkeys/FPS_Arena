@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3d566568e9008448181907e87a7ee36c
+timeCreated: 1451343549
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Animation_Controllers/Hips_AC.controller
+  uploadId: 173576

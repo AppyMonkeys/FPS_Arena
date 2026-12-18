@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c63b1fccb580a4610b64ba4b1539be71
+timeCreated: 1451358202
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex05/Leg.mat
+  uploadId: 173576

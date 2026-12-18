@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0e4e3244b1e9242838555e0f456c0a40
+timeCreated: 1451156861
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Materials/Torso03.mat
+  uploadId: 173576

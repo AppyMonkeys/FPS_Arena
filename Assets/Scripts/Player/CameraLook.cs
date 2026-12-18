@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using DG.Tweening;
+using Unity.Cinemachine;
 
 public class CameraLook : MonoBehaviour
 {
@@ -33,13 +34,14 @@ public class CameraLook : MonoBehaviour
     float yRot;
 
     #region UNITY FUNCTIONS
+
     private void Start()
     {
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         cam = GetComponent<Camera>();
     }
-    
+
     private void Update()
     {
         //inputs

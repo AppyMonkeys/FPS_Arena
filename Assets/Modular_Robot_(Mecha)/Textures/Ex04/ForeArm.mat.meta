@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6b826ad69e51d41a697bbc67ff978128
+timeCreated: 1451356040
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52868
+  packageName: 'Modular Robot: Mecha'
+  packageVersion: 1.0.1
+  assetPath: Assets/Modular_Robot_(Mecha)/Textures/Ex04/ForeArm.mat
+  uploadId: 173576
