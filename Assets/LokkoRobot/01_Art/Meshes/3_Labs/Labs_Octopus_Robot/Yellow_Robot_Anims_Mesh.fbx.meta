@@ -1,0 +1,2573 @@
+fileFormatVersion: 2
+guid: 70e4c31cb01671141bb8e26fbed625ff
+ModelImporter:
+  serializedVersion: 24000
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Yellow_Robot_Mat
+    second: {fileID: 2100000, guid: 6c8ee4b2c4cc86d44ab84e6f01112a72, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: palette.002
+    second: {fileID: 2100000, guid: 06171cc51fc8b8149bb922ceab3cd9b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: palette.003
+    second: {fileID: 2100000, guid: 06171cc51fc8b8149bb922ceab3cd9b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: palette.004
+    second: {fileID: 2100000, guid: 06171cc51fc8b8149bb922ceab3cd9b9, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Robot_SinglePlayer_Walk_Cycle_v3' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'spine.004' has translation
+      animation that will be discarded.\n\t'shoulder.L' has translation animation
+      that will be discarded.\n\t'shoulder.R' has translation animation that will
+      be discarded.\n\t'pelvis.L' has translation animation that will be discarded.\n\t'pelvis.L'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'pelvis.R'
+      has translation animation that will be discarded.\n\t'pelvis.R' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Run_v3' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\t'spine.004' has translation animation that will
+      be discarded.\n\t'pelvis.L' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'pelvis.R' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Glider'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_JettBoost' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\nClip 'Robot_SinglePlayer_Teeter' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'spine.002' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Jump_Spin
+      ' has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Laser _Death' has import animation warnings that might
+      lower retargeting quality:\nNote: Activate translation DOF on avatar to improve
+      retargeting quality.\n\t'spine.002' is inbetween humanoid transforms and has
+      rotation animation that will be discarded.\n\t'spine.004' has translation animation
+      that will be discarded.\n\t'f_index.01.L' has translation animation that will
+      be discarded.\n\t'f_middle.01.L' has translation animation that will be discarded.\n\t'f_ring.01.L'
+      has translation animation that will be discarded.\n\t'f_pinky.01.L' has translation
+      animation that will be discarded.\n\t'f_index.01.R' has translation animation
+      that will be discarded.\n\t'f_middle.01.R' has translation animation that will
+      be discarded.\n\t'f_ring.01.R' has translation animation that will be discarded.\n\t'f_pinky.01.R'
+      has translation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Falling_Horizontal'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Falling_Vertical' has import animation warnings that might
+      lower retargeting quality:\nNote: Activate translation DOF on avatar to improve
+      retargeting quality.\n\t'spine.002' is inbetween humanoid transforms and has
+      rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_ Jog'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'pelvis.L' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'pelvis.R'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_ Cube_Gun_Jog_Cycle' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'spine.002' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'spine.004' has translation
+      animation that will be discarded.\n\t'pelvis.L' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'pelvis.R' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Fast_Run_v2' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\t'spine.004' has translation animation that will
+      be discarded.\n\t'pelvis.L' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'pelvis.R' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Boxing_Walk_Cycle'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'shoulder.L' has translation
+      animation that will be discarded.\n\t'shoulder.R' has translation animation
+      that will be discarded.\n\t'pelvis.L' has translation animation that will be
+      discarded.\n\t'pelvis.L' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'pelvis.R' has translation animation that
+      will be discarded.\n\t'pelvis.R' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Action_Idle'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Idle' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Boxing_Idle' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\nClip 'Robot_SinglePlayer_Cube_Gun_Idle' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'spine.002' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Respawn'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'f_index.01.L' has translation
+      animation that will be discarded.\n\t'f_middle.01.L' has translation animation
+      that will be discarded.\n\t'f_ring.01.L' has translation animation that will
+      be discarded.\n\t'f_pinky.01.L' has translation animation that will be discarded.\n\t'f_index.01.R'
+      has translation animation that will be discarded.\n\t'f_middle.01.R' has translation
+      animation that will be discarded.\n\t'f_ring.01.R' has translation animation
+      that will be discarded.\n\t'f_pinky.01.R' has translation animation that will
+      be discarded.\n\t'pelvis.L' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Continous_Punch_V8'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'shoulder.L' has translation
+      animation that will be discarded.\n\t'upper_arm.L' has scale animation that
+      will be discarded.\n\nClip 'Robot_SinglePlayer_Jump_v4' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'pelvis.L' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_
+      Boxing_Jog_Cycle' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'pelvis.L' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'pelvis.R'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Stagger' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\t'spine.004' has translation animation that will
+      be discarded.\n\t'palm.01.L' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'f_index.01.L' has translation animation
+      that will be discarded.\n\t'f_middle.01.L' has translation animation that will
+      be discarded.\n\t'f_ring.01.L' has translation animation that will be discarded.\n\t'palm.04.L'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'f_pinky.01.L'
+      has translation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Cube_Gun_Walk_Cycle'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'shoulder.L' has translation
+      animation that will be discarded.\n\t'shoulder.R' has translation animation
+      that will be discarded.\n\t'pelvis.L' has translation animation that will be
+      discarded.\n\t'pelvis.L' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'pelvis.R' has translation animation that
+      will be discarded.\n\t'pelvis.R' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Cube_Gun_Run_Cycle'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'pelvis.L' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'pelvis.R'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Run_To_Stop' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\t'spine.004' has translation animation that will
+      be discarded.\n\t'f_index.01.L' has translation animation that will be discarded.\n\t'f_middle.01.L'
+      has translation animation that will be discarded.\n\t'f_ring.01.L' has translation
+      animation that will be discarded.\n\t'f_pinky.01.L' has translation animation
+      that will be discarded.\n\t'pelvis.L' is inbetween humanoid transforms and
+      has rotation animation that will be discarded.\n\t'pelvis.R' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Cube_Gun_Idle_Break'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Cubegun Idle 01 to 02 Trans' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'spine.002' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Powerup'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Powerup_V2' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\t'shoulder.R' has translation animation that will
+      be discarded.\n\nClip 'Robot_SinglePlayer_Dodge' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'spine.002' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'shoulder.L' has translation
+      animation that will be discarded.\n\t'upper_arm.L' has translation animation
+      that will be discarded.\n\t'shoulder.R' has translation animation that will
+      be discarded.\n\t'upper_arm.R' has translation animation that will be discarded.\n\t'f_index.01.R'
+      has translation animation that will be discarded.\n\t'f_middle.01.R' has translation
+      animation that will be discarded.\n\t'f_ring.01.R' has translation animation
+      that will be discarded.\n\t'f_pinky.01.R' has translation animation that will
+      be discarded.\n\nClip 'Robot_SinglePlayer_Dash_To_Idle' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'spine.002' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'f_index.01.L' has translation
+      animation that will be discarded.\n\t'thumb.01.L' has translation animation
+      that will be discarded.\n\t'f_middle.01.L' has translation animation that will
+      be discarded.\n\t'f_ring.01.L' has translation animation that will be discarded.\n\t'f_pinky.01.L'
+      has translation animation that will be discarded.\n\t'f_index.01.R' has translation
+      animation that will be discarded.\n\t'thumb.01.R' has translation animation
+      that will be discarded.\n\t'f_middle.01.R' has translation animation that will
+      be discarded.\n\t'f_pinky.01.R' has translation animation that will be discarded.\n\t'pelvis.L'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'pelvis.R'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Knockback' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\t'f_index.01.L' has translation animation that will
+      be discarded.\n\t'f_middle.01.L' has translation animation that will be discarded.\n\t'f_ring.01.L'
+      has translation animation that will be discarded.\n\t'f_pinky.01.L' has translation
+      animation that will be discarded.\n\t'f_index.01.R' has translation animation
+      that will be discarded.\n\t'f_middle.01.R' has translation animation that will
+      be discarded.\n\t'f_ring.01.R' has translation animation that will be discarded.\n\t'f_pinky.01.R'
+      has translation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Slide_To_Run'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'f_index.01.L'
+      has translation animation that will be discarded.\n\t'f_middle.01.L' has translation
+      animation that will be discarded.\n\t'f_ring.01.L' has translation animation
+      that will be discarded.\n\t'f_pinky.01.L' has translation animation that will
+      be discarded.\n\t'f_index.01.R' has translation animation that will be discarded.\n\t'f_middle.01.R'
+      has translation animation that will be discarded.\n\t'f_ring.01.R' has translation
+      animation that will be discarded.\n\t'f_pinky.01.R' has translation animation
+      that will be discarded.\n\t'pelvis.L' is inbetween humanoid transforms and
+      has rotation animation that will be discarded.\n\t'pelvis.R' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Slide_Right'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Slide_Left' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\nClip 'Robot_SinglePlayer_Slide' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'spine.002' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Boxing_Run_Cycle'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'pelvis.L' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'pelvis.R'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Boxing_Fast_Run_Cycle' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'spine.002' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'spine.004' has translation
+      animation that will be discarded.\n\t'pelvis.L' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'pelvis.R' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Death_Pop' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine.002' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\nClip 'Robot_SinglePlayer_Earthquake_To_Run' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'spine.002' is
+      inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'spine.004'
+      has translation animation that will be discarded.\n\t'shoulder.L' has translation
+      animation that will be discarded.\n\t'f_index.01.L' has translation animation
+      that will be discarded.\n\t'f_middle.01.L' has translation animation that will
+      be discarded.\n\t'f_ring.01.L' has translation animation that will be discarded.\n\t'f_pinky.01.L'
+      has translation animation that will be discarded.\n\t'f_index.01.R' has translation
+      animation that will be discarded.\n\t'f_middle.01.R' has translation animation
+      that will be discarded.\n\t'f_ring.01.R' has translation animation that will
+      be discarded.\n\t'f_pinky.01.R' has translation animation that will be discarded.\n\t'pelvis.L'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'pelvis.R'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'Robot_SinglePlayer_Run_To_Earthquake' has import animation warnings that might
+      lower retargeting quality:\nNote: Activate translation DOF on avatar to improve
+      retargeting quality.\n\t'spine.002' is inbetween humanoid transforms and has
+      rotation animation that will be discarded.\n\t'f_index.01.L' has translation
+      animation that will be discarded.\n\t'f_middle.01.L' has translation animation
+      that will be discarded.\n\t'f_ring.01.L' has translation animation that will
+      be discarded.\n\t'f_pinky.01.L' has translation animation that will be discarded.\n\t'f_index.01.R'
+      has translation animation that will be discarded.\n\t'f_middle.01.R' has translation
+      animation that will be discarded.\n\t'f_ring.01.R' has translation animation
+      that will be discarded.\n\t'f_pinky.01.R' has translation animation that will
+      be discarded.\n\t'pelvis.L' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'pelvis.R' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'Robot_SinglePlayer_Death_Fall'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine.002'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'thigh.L'
+      has translation animation that will be discarded.\n\t'thigh.L' has scale animation
+      that will be discarded.\n\t'shin.L' has scale animation that will be discarded.\n\t'foot.L'
+      has scale animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_TPose_Anim
+      takeName: Robot_SinglePlayer_TPose_Anim
+      internalID: -6871139004967327890
+      firstFrame: 0
+      lastFrame: 21
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Walk_Cycle_v3
+      takeName: Robot_SinglePlayer_Walk_Cycle_v3
+      internalID: 7861285083897776613
+      firstFrame: 0
+      lastFrame: 45
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Run_v3
+      takeName: Robot_SinglePlayer_Run_v3
+      internalID: 4092198240727296085
+      firstFrame: 0
+      lastFrame: 21
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Glider
+      takeName: Robot_SinglePlayer_Glider
+      internalID: -2624273159045673561
+      firstFrame: 0
+      lastFrame: 17
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_JettBoost
+      takeName: Robot_SinglePlayer_JettBoost
+      internalID: -4255425386497866057
+      firstFrame: 0
+      lastFrame: 17
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Teeter
+      takeName: Robot_SinglePlayer_Teeter
+      internalID: 3372161459611182893
+      firstFrame: 0
+      lastFrame: 56
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: 'Robot_SinglePlayer_Jump_Spin '
+      takeName: 'Robot_SinglePlayer_Jump_Spin '
+      internalID: 4593096784905673754
+      firstFrame: 0
+      lastFrame: 22
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Laser _Death
+      takeName: Robot_SinglePlayer_Laser _Death
+      internalID: 6122188069451107776
+      firstFrame: 0
+      lastFrame: 37
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Falling_Horizontal
+      takeName: Robot_SinglePlayer_Falling_Horizontal
+      internalID: 6200947764766577988
+      firstFrame: 0
+      lastFrame: 34
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Falling_Vertical
+      takeName: Robot_SinglePlayer_Falling_Vertical
+      internalID: 1222547786568283406
+      firstFrame: 0
+      lastFrame: 34
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_ Jog
+      takeName: Robot_SinglePlayer_ Jog
+      internalID: 3624113951342484846
+      firstFrame: 0
+      lastFrame: 26
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_ Cube_Gun_Jog_Cycle
+      takeName: Robot_SinglePlayer_ Cube_Gun_Jog_Cycle
+      internalID: -8068279105154973545
+      firstFrame: 0
+      lastFrame: 26
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Fast_Run_v2
+      takeName: Robot_SinglePlayer_Fast_Run_v2
+      internalID: 979355589514423687
+      firstFrame: 0
+      lastFrame: 18
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Boxing_Walk_Cycle
+      takeName: Robot_SinglePlayer_Boxing_Walk_Cycle
+      internalID: 3224223915672673483
+      firstFrame: 0
+      lastFrame: 45
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Action_Idle
+      takeName: Robot_SinglePlayer_Action_Idle
+      internalID: 8278245777884269979
+      firstFrame: 0
+      lastFrame: 29
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Idle
+      takeName: Robot_SinglePlayer_Idle
+      internalID: 5303761198541379724
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Boxing_Idle
+      takeName: Robot_SinglePlayer_Boxing_Idle
+      internalID: -4506364567601178234
+      firstFrame: 0
+      lastFrame: 29
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Cube_Gun_Idle
+      takeName: Robot_SinglePlayer_Cube_Gun_Idle
+      internalID: 8134013029562660538
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Respawn
+      takeName: Robot_SinglePlayer_Respawn
+      internalID: 5716646114014212841
+      firstFrame: 0
+      lastFrame: 33
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Continous_Punch_V8
+      takeName: Robot_SinglePlayer_Continous_Punch_V8
+      internalID: 2157112802053072130
+      firstFrame: 0
+      lastFrame: 14
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Jump_v4
+      takeName: Robot_SinglePlayer_Jump_v4
+      internalID: -5973873567086772859
+      firstFrame: 0
+      lastFrame: 39
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_ Boxing_Jog_Cycle
+      takeName: Robot_SinglePlayer_ Boxing_Jog_Cycle
+      internalID: 5948455411336870542
+      firstFrame: 0
+      lastFrame: 26
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Stagger
+      takeName: Robot_SinglePlayer_Stagger
+      internalID: 732929179289000280
+      firstFrame: 0
+      lastFrame: 39
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Cube_Gun_Walk_Cycle
+      takeName: Robot_SinglePlayer_Cube_Gun_Walk_Cycle
+      internalID: -7255101058282991076
+      firstFrame: 0
+      lastFrame: 45
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Cube_Gun_Run_Cycle
+      takeName: Robot_SinglePlayer_Cube_Gun_Run_Cycle
+      internalID: -3380604556179448236
+      firstFrame: 0
+      lastFrame: 21
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Run_To_Stop
+      takeName: Robot_SinglePlayer_Run_To_Stop
+      internalID: -2648654539448205690
+      firstFrame: 0
+      lastFrame: 31
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Cube_Gun_Idle_Break
+      takeName: Robot_SinglePlayer_Cube_Gun_Idle_Break
+      internalID: -8750084568114499988
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Cubegun Idle 01 to 02 Trans
+      takeName: Robot_SinglePlayer_Cubegun Idle 01 to 02 Trans
+      internalID: 4253531505379146402
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Powerup
+      takeName: Robot_SinglePlayer_Powerup
+      internalID: 64531391081087355
+      firstFrame: 0
+      lastFrame: 23
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Powerup_V2
+      takeName: Robot_SinglePlayer_Powerup_V2
+      internalID: -4020002541944548441
+      firstFrame: 0
+      lastFrame: 25
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Dodge
+      takeName: Robot_SinglePlayer_Dodge
+      internalID: 2609464596248518998
+      firstFrame: 0
+      lastFrame: 33
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Dash_To_Idle
+      takeName: Robot_SinglePlayer_Dash_To_Idle
+      internalID: 2977319699790871053
+      firstFrame: 0
+      lastFrame: 27
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Knockback
+      takeName: Robot_SinglePlayer_Knockback
+      internalID: -2778746733247825166
+      firstFrame: 0
+      lastFrame: 33
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Slide_To_Run
+      takeName: Robot_SinglePlayer_Slide_To_Run
+      internalID: 244827791550821243
+      firstFrame: 0
+      lastFrame: 27
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Slide_Right
+      takeName: Robot_SinglePlayer_Slide_Right
+      internalID: 4783364912072200524
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Slide_Left
+      takeName: Robot_SinglePlayer_Slide_Left
+      internalID: -5379004067751471201
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Slide
+      takeName: Robot_SinglePlayer_Slide
+      internalID: -3575748236438332227
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Boxing_Run_Cycle
+      takeName: Robot_SinglePlayer_Boxing_Run_Cycle
+      internalID: -6014194229600312131
+      firstFrame: 0
+      lastFrame: 21
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Boxing_Fast_Run_Cycle
+      takeName: Robot_SinglePlayer_Boxing_Fast_Run_Cycle
+      internalID: -3813942396737026086
+      firstFrame: 0
+      lastFrame: 18
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Death_Pop
+      takeName: Robot_SinglePlayer_Death_Pop
+      internalID: -2169272957182519881
+      firstFrame: 0
+      lastFrame: 25
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Dash_Pose
+      takeName: Robot_SinglePlayer_Dash_Pose
+      internalID: -6495993076619292771
+      firstFrame: 0
+      lastFrame: 20
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Earthquake_To_Run
+      takeName: Robot_SinglePlayer_Earthquake_To_Run
+      internalID: 5976679420682922426
+      firstFrame: 0
+      lastFrame: 20
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Run_To_Earthquake
+      takeName: Robot_SinglePlayer_Run_To_Earthquake
+      internalID: 3436866451904030697
+      firstFrame: 0
+      lastFrame: 8
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Robot_SinglePlayer_Death_Fall
+      takeName: Robot_SinglePlayer_Death_Fall
+      internalID: 3623384892872555493
+      firstFrame: 0
+      lastFrame: 33
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: spine
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thigh.L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thigh.R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shin.L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shin.R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine.001
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine.003
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine.004
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine.005
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine.006
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shoulder.L
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shoulder.R
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upper_arm.L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upper_arm.R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: forearm.L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: forearm.R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.L
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.R
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toe.L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toe.R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thumb.01.L
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thumb.02.L
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_index.01.L
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_index.02.L
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_middle.01.L
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_middle.02.L
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_ring.01.L
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_ring.02.L
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_pinky.01.L
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_pinky.02.L
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thumb.01.R
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thumb.02.R
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_index.01.R
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_index.02.R
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_middle.01.R
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_middle.02.R
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_ring.01.R
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_ring.02.R
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_pinky.01.R
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: f_pinky.02.R
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Yellow_Robot_Anims_Mesh(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Robot_Rig
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: -0.000000047078487, z: -0.000000047078487, w: 0.7071068}
+      scale: {x: 3.2105248, y: 3.2105248, z: 3.2105248}
+    - name: Root
+      parentName: Robot_Rig
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 1, y: 4.622913e-24, z: -0.0000000754979, w: 6.123234e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine
+      parentName: Root
+      position: {x: -0.00000013657196, y: -0.061794825, z: -0.8455999}
+      rotation: {x: -0.6018373, y: -0.000000034908762, z: 0.000000117182054, w: 0.79861873}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine.001
+      parentName: spine
+      position: {x: 6.661338e-15, y: 0.16381213, z: -0.000000016763805}
+      rotation: {x: -0.015020859, y: -0.000000119195825, z: 0.00000000537187, w: 0.9998872}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: spine.002
+      parentName: spine.001
+      position: {x: -8.9928065e-15, y: 0.080941804, z: -0.000000013271342}
+      rotation: {x: -0.18286535, y: 0.00000011719915, z: 0.00000006539776, w: 0.98313797}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine.003
+      parentName: spine.002
+      position: {x: 7.771561e-16, y: 0.055196706, z: -0.0000000030267961}
+      rotation: {x: 0.0008244186, y: 0.00000010193359, z: 0.00000012654743, w: 0.9999997}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: spine.004
+      parentName: spine.003
+      position: {x: 1.1071005e-14, y: 0.22167595, z: 0.019477298}
+      rotation: {x: 0.24483836, y: -0.00000023140201, z: -0.000000058374564, w: 0.9695639}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine.005
+      parentName: spine.004
+      position: {x: -8.881784e-15, y: 0.07860206, z: 0.000000040978225}
+      rotation: {x: -0.09485772, y: 0.0000002365447, z: 0.000000022823517, w: 0.99549085}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine.006
+      parentName: spine.005
+      position: {x: 2.5673907e-15, y: 0.07448909, z: 0.000000003725286}
+      rotation: {x: -0.09371171, y: -0.00000012089424, z: 0.000000011298963, w: 0.9955994}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: shoulder.L
+      parentName: spine.004
+      position: {x: -0.5106637, y: 0.25714126, z: -0.15248713}
+      rotation: {x: 0.59474427, y: -0.575033, z: -0.3907585, w: -0.4036385}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1}
+    - name: upper_arm.L
+      parentName: shoulder.L
+      position: {x: 0.025696835, y: 0.25728425, z: 0.015219544}
+      rotation: {x: 0.008539512, y: -0.70661175, z: -0.008856231, w: 0.7074945}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: forearm.L
+      parentName: upper_arm.L
+      position: {x: 0.000000062827894, y: 0.30695564, z: -0.000000007916242}
+      rotation: {x: 0.0560329, y: 0.0014152522, z: 0.009278631, w: 0.99838483}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: hand.L
+      parentName: forearm.L
+      position: {x: 0.000000019645086, y: 0.77296567, z: 0.0000000048894435}
+      rotation: {x: -0.10484541, y: -0.058157638, z: 0.0382536, w: 0.9920493}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: palm.01.L
+      parentName: hand.L
+      position: {x: -0.015575964, y: 0.18099071, z: 0.08552186}
+      rotation: {x: 0.088915505, y: -0.7579102, z: -0.1198553, w: 0.6350598}
+      scale: {x: 0.9999998, y: 0.99999976, z: 0.99999994}
+    - name: f_index.01.L
+      parentName: palm.01.L
+      position: {x: -0.003622681, y: 0.18857801, z: 0.009419598}
+      rotation: {x: 0.07422663, y: -0.5974158, z: 0.094634876, w: 0.7928612}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: f_index.02.L
+      parentName: f_index.01.L
+      position: {x: -0.00000005098991, y: 0.08720887, z: 0.000000013038516}
+      rotation: {x: 0.07271081, y: 0.6987628, z: -0.09285004, w: 0.70556545}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: thumb.01.L
+      parentName: palm.01.L
+      position: {x: 0.12956157, y: 0.030324291, z: 0.067268714}
+      rotation: {x: -0.29158902, y: -0.59440076, z: -0.22461815, w: 0.7149897}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: thumb.02.L
+      parentName: thumb.01.L
+      position: {x: -0.000000042608008, y: 0.11438272, z: 0.0000000661239}
+      rotation: {x: 0.08125083, y: -0.0021989895, z: -0.0072425376, w: 0.99666494}
+      scale: {x: 1, y: 1, z: 1}
+    - name: palm.02.L
+      parentName: hand.L
+      position: {x: -0.021173598, y: 0.15401521, z: 0.023885358}
+      rotation: {x: 0.040528648, y: -0.7286423, z: -0.04896458, w: 0.68193865}
+      scale: {x: 0.9999999, y: 0.9999996, z: 0.99999994}
+    - name: f_middle.01.L
+      parentName: palm.02.L
+      position: {x: 0.0010522716, y: 0.2118643, z: 0.011875092}
+      rotation: {x: 0.00065302476, y: -0.6422274, z: 0.038356412, w: 0.7655536}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: f_middle.02.L
+      parentName: f_middle.01.L
+      position: {x: -0.00000011839438, y: 0.1007733, z: -0.000000007450581}
+      rotation: {x: 0.0072451453, y: 0.0022573632, z: -0.120797455, w: 0.9926482}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: palm.03.L
+      parentName: hand.L
+      position: {x: -0.02906731, y: 0.15913983, z: -0.03451412}
+      rotation: {x: -0.025939215, y: -0.6644534, z: 0.02181039, w: 0.7465609}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: f_ring.01.L
+      parentName: palm.03.L
+      position: {x: 0.00048524328, y: 0.21838304, z: 0.011934024}
+      rotation: {x: -0.065984026, y: -0.71303594, z: -0.03713295, w: 0.6970274}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: f_ring.02.L
+      parentName: f_ring.01.L
+      position: {x: -0.00000007811468, y: 0.07641614, z: 0.0000000018626451}
+      rotation: {x: -0.019039756, y: 0.020292202, z: -0.18420261, w: 0.98249435}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: palm.04.L
+      parentName: hand.L
+      position: {x: -0.039284807, y: 0.14498965, z: -0.08302384}
+      rotation: {x: -0.07159995, y: -0.6205716, z: 0.08690038, w: 0.7760237}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: f_pinky.01.L
+      parentName: palm.04.L
+      position: {x: -0.0052080005, y: 0.23518266, z: -0.003813751}
+      rotation: {x: -0.12056533, y: -0.7353097, z: -0.08176471, w: 0.6618898}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: f_pinky.02.L
+      parentName: f_pinky.01.L
+      position: {x: 0.000000015133992, y: 0.06212046, z: -0.0000000121071935}
+      rotation: {x: -0.01196046, y: 0.0021800753, z: -0.09416931, w: 0.99548197}
+      scale: {x: 1.0000001, y: 1, z: 0.99999994}
+    - name: shoulder.R
+      parentName: spine.004
+      position: {x: 0.5106634, y: 0.25714123, z: -0.15248762}
+      rotation: {x: 0.5947443, y: 0.57503295, z: 0.39075825, w: -0.4036388}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.9999999}
+    - name: upper_arm.R
+      parentName: shoulder.R
+      position: {x: -0.025696868, y: 0.2572844, z: 0.015219879}
+      rotation: {x: 0.008538781, y: 0.70661134, z: 0.008855689, w: 0.70749503}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: forearm.R
+      parentName: upper_arm.R
+      position: {x: 0.000000005329639, y: 0.306956, z: 0.0000000011641532}
+      rotation: {x: 0.056032892, y: -0.0014146563, z: -0.009278045, w: 0.99838483}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: hand.R
+      parentName: forearm.R
+      position: {x: -0.00000002142042, y: 0.7729659, z: -0.000000042375177}
+      rotation: {x: -0.1048454, y: 0.058157947, z: -0.038255155, w: 0.9920493}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: palm.01.R
+      parentName: hand.R
+      position: {x: 0.015574345, y: 0.18098922, z: 0.08552699}
+      rotation: {x: 0.088916324, y: 0.7579103, z: 0.119857356, w: 0.6350591}
+      scale: {x: 0.99999994, y: 0.99999976, z: 1}
+    - name: f_index.01.R
+      parentName: palm.01.R
+      position: {x: 0.0036227405, y: 0.18857794, z: 0.009419723}
+      rotation: {x: 0.074224696, y: 0.5974159, z: -0.09463359, w: 0.7928615}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: f_index.02.R
+      parentName: f_index.01.R
+      position: {x: -0.000000077299774, y: 0.087209225, z: 0.000000006519258}
+      rotation: {x: 0.07271101, y: -0.6987627, z: 0.09285031, w: 0.70556545}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: thumb.01.R
+      parentName: palm.01.R
+      position: {x: -0.12956174, y: 0.030323721, z: 0.067268975}
+      rotation: {x: -0.291593, y: 0.5943991, z: 0.22462036, w: 0.7149888}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: thumb.02.R
+      parentName: thumb.01.R
+      position: {x: 0.00000006123446, y: 0.11438277, z: -0.000000003259629}
+      rotation: {x: 0.081251696, y: 0.0021990514, z: 0.0072426368, w: 0.9966649}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: palm.02.R
+      parentName: hand.R
+      position: {x: 0.021171814, y: 0.15401421, z: 0.023890376}
+      rotation: {x: 0.040529598, y: 0.72864246, z: 0.04896642, w: 0.6819383}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: f_middle.01.R
+      parentName: palm.02.R
+      position: {x: -0.0010523722, y: 0.21186407, z: 0.0118751945}
+      rotation: {x: 0.0006519293, y: 0.64222777, z: -0.038352855, w: 0.76555353}
+      scale: {x: 0.9999998, y: 0.9999998, z: 0.99999994}
+    - name: f_middle.02.R
+      parentName: f_middle.01.R
+      position: {x: 0.00000016958802, y: 0.100773394, z: -0.0000000018626451}
+      rotation: {x: 0.0072451513, y: -0.0022573632, z: 0.12079754, w: 0.9926482}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: palm.03.R
+      parentName: hand.R
+      position: {x: 0.029065404, y: 0.15913908, z: -0.034509078}
+      rotation: {x: -0.025938032, y: 0.6644539, z: -0.021808526, w: 0.7465605}
+      scale: {x: 0.99999976, y: 0.99999994, z: 0.99999994}
+    - name: f_ring.01.R
+      parentName: palm.03.R
+      position: {x: -0.00048521534, y: 0.2183832, z: 0.0119338455}
+      rotation: {x: -0.106425576, y: 0.70532507, z: -0.046315484, w: 0.69931763}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: f_ring.02.R
+      parentName: f_ring.01.R
+      position: {x: -0.000000057625584, y: 0.076416336, z: 0.000000013038516}
+      rotation: {x: -0.019039515, y: -0.020292092, z: 0.18420167, w: 0.98249453}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: palm.04.R
+      parentName: hand.R
+      position: {x: 0.039282877, y: 0.14498916, z: -0.08301884}
+      rotation: {x: -0.07159864, y: 0.62057215, z: -0.0868986, w: 0.7760235}
+      scale: {x: 0.9999998, y: 0.99999964, z: 0.99999976}
+    - name: f_pinky.01.R
+      parentName: palm.04.R
+      position: {x: 0.0052079707, y: 0.235183, z: -0.0038139606}
+      rotation: {x: -0.120564595, y: 0.73531014, z: 0.08176782, w: 0.6618892}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: f_pinky.02.R
+      parentName: f_pinky.01.R
+      position: {x: 0.00000022817403, y: 0.06212028, z: -0.000000035390258}
+      rotation: {x: -0.011960437, y: -0.0021799773, z: 0.09416941, w: 0.99548197}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: pelvis.L
+      parentName: spine
+      position: {x: -0.08902411, y: 0.0441141, z: 0.04858909}
+      rotation: {x: -0.49789122, y: 0.5466746, z: 0.44360012, w: 0.50642884}
+      scale: {x: 0.99999976, y: 0.9999997, z: 1}
+    - name: thigh.L
+      parentName: pelvis.L
+      position: {x: 0.023961173, y: 0.36380312, z: 0.061217666}
+      rotation: {x: -0.74113256, y: 0.08191007, z: 0.079015814, w: 0.6616417}
+      scale: {x: 0.99999976, y: 1.0000006, z: 0.9999996}
+    - name: shin.L
+      parentName: thigh.L
+      position: {x: 0.0000000052448854, y: 0.54601556, z: 0.0000000035332692}
+      rotation: {x: -0.000000053969515, y: -0.000000035223476, z: -0.0655476, w: 0.99784946}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: foot.L
+      parentName: shin.L
+      position: {x: -2.834213e-10, y: 0.32730627, z: -0.00000003964061}
+      rotation: {x: 0.00000013719868, y: -0.000000053591933, z: 0.6353348, w: 0.7722369}
+      scale: {x: 0.99999934, y: 1.0000005, z: 1.0000005}
+    - name: toe.L
+      parentName: foot.L
+      position: {x: 0.0000000031140814, y: 0.2859812, z: 0.000000017940309}
+      rotation: {x: 0.101662114, y: -0.6997605, z: 0.101662084, w: 0.6997607}
+      scale: {x: 1.0000001, y: 1.0000002, z: 0.99999994}
+    - name: heel.02.L
+      parentName: foot.L
+      position: {x: 0.10707321, y: -0.005022824, z: -0.045144025}
+      rotation: {x: 0.5666914, y: -0.42291933, z: -0.42291945, w: 0.5666915}
+      scale: {x: 0.9999999, y: 1, z: 0.9999999}
+    - name: pelvis.R
+      parentName: spine
+      position: {x: 0.08902413, y: 0.044114042, z: 0.04858908}
+      rotation: {x: -0.49789125, y: -0.5466745, z: -0.44360003, w: 0.506429}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999999}
+    - name: thigh.R
+      parentName: pelvis.R
+      position: {x: -0.023961168, y: 0.36380303, z: 0.061217383}
+      rotation: {x: -0.7411327, y: -0.081909746, z: -0.07901541, w: 0.6616417}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: shin.R
+      parentName: thigh.R
+      position: {x: 0.000000008473258, y: 0.54601544, z: 0.00000008405012}
+      rotation: {x: -0.00000002594972, y: -0.000000040521446, z: 0.06554622, w: 0.9978495}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1}
+    - name: foot.R
+      parentName: shin.R
+      position: {x: -0.000000005913929, y: 0.3273064, z: 0.000000033530775}
+      rotation: {x: 0.00000011973738, y: 0.000000070083885, z: -0.6353341, w: 0.7722374}
+      scale: {x: 1, y: 1.0000004, z: 1.0000002}
+    - name: toe.R
+      parentName: foot.R
+      position: {x: -0.000000006816016, y: 0.28598118, z: 0.000000026548905}
+      rotation: {x: 0.101662196, y: 0.6997603, z: -0.101662144, w: 0.69976074}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: heel.02.R
+      parentName: foot.R
+      position: {x: -0.107073285, y: -0.0050228164, z: -0.045144007}
+      rotation: {x: 0.56669134, y: 0.4229193, z: 0.42291954, w: 0.5666915}
+      scale: {x: 1, y: 1, z: 1}
+    - name: SP_Robot_Arm.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Arm.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Body
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: SP_Robot_Elbow.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Elbow.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Foot.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Foot.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_ForeArm.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_ForeArm.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Hand.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Hand.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Hip
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Index01.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Index01.R.001
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Index02.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Index02.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Index03.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Index03.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_LittleF01.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_LittleF01.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_LittleF02.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_LittleF02.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_LittleF03.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_LittleF03.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_MiddleF01.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_MiddleF01.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_MiddleF02.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_MiddleF02.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_MiddleF03.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_MiddleF03.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_RingF01.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_RingF01.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_RingF02.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_RingF02.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_RingF03.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_RingF03.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Shin.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Shin.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Shoulder01.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Shoulder01.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Shoulder02.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Shoulder02.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Spine
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thigh01.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thigh01.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thigh02.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thigh02.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thumb01.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thumb01.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thumb02.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thumb02.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thumb03.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Thumb03.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Toe.L
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    - name: SP_Robot_Toe.R
+      parentName: Yellow_Robot_Anims_Mesh(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0.000000021855698, z: 0.000000029802317, w: 1}
+      scale: {x: 0.999998, y: 0.999998, z: 0.999998}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 1
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

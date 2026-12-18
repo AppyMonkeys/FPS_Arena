@@ -1,0 +1,14 @@
+{
+    "name": "LokkoRobot",
+    "rootNamespace": "",
+    "references": ["KinematicCharacterController", "Unity.InputSystem", "UnityEngine.UI", "Unity.Cinemachine", "Unity.Postprocessing.Runtime", "PrimeTween.Runtime", "ScriptableObject-Architecture", "MoreMountains.Feedbacks", "MoreMountains.Tools", "FMODUnity"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

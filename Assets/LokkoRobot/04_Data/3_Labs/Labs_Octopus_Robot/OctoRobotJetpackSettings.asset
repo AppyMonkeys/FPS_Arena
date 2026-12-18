@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4df044e4e06e9a438a57f57ddba7e93, type: 3}
+  m_Name: OctoRobotJetpackSettings
+  m_EditorClassIdentifier: 
+  _cheatPanelTab: Jetpack
+  _cheatPanelOrder: 4
+  _cheatPanelFields:
+  - glideSpeed
+  - speedUpTime
+  - slowDownTime
+  - glideTurnSpeed
+  - speedWhileAiming
+  - glideTime
+  glideHeight: 1.5
+  riseSpeed: 2.5
+  heightEase: 0.35
+  sinkSpeed: 0.4
+  lookAhead: 0.35
+  waterLayers:
+    serializedVersion: 2
+    m_Bits: 16
+  bobHeight: 3
+  bobEvery: 1.8
+  glideSpeed: 1.3
+  speedUpTime: 0.6
+  slowDownTime: 1
+  glideTurnSpeed: 120
+  turnShare: 1
+  speedWhileAiming: 0.5
+  leanForward: 14
+  bankIntoTurns: 18
+  leanEase: 0.25
+  glideTime: 5
+  leastToStart: 0.15
+  lowAt: 0.25
+  refillDelay: 0.6
+  refillTime: 3
+  refillsInAir: 0
+  cooldown: 4
+  cameraZoomOut: 34.35
+  cameraRaise: 50
+  autoRotateCamera: 1
+  cameraTurnSpeed: 300
+  stickReaimAngle: 45
+  widenFieldOfView: 1
+  cameraWiden: 8
+  cameraEaseIn: 0.5
+  cameraEaseOut: 0.8
+  takeOffShake: 0.2
+  flameOutShake: 0.1
+  flameSize: 1
+  flameAmount: 1
+  flameReach: 1.5
+  flameSpeed: 5
+  flameSmokeSpread: 1.2
+  flameSmokeTime: 1.2
+  flameSmokeSize: 0.5
+  smokeAmount: 0.1
+  smokeSize: 0.5
+  smokeFallSpeed: 1.5
+  smokeSpread: 0.6
+  smokeSpreadTime: 1.2
+  groundWashUnder: 2
+  trailsAbove: 0.5
+  wingSpeed: 1
+  wingsFoldAfter: 0.2
+  wingsBlendTime: 0.4
+  fanHoverSpin: 1.2
+  fanFullSpin: 3
+  fanSpinUp: 0.4
+  fanRunDown: 1.2
+  fanClockwise: 1
+  waterPushOut: 2.5
+  waterPushSpeed: 1.2
+  waterFoam: 1
+  sprayHeight: 0.6
+  sprayReach: 2.6
+  bubbleRiseTime: 1
+  meterPrefab: {fileID: 6986781636013556173, guid: 70895136d1075ad4aac18b8e3b27aaae, type: 3}
+  icon: {fileID: 21300000, guid: b67ed0a7e7fc0ec419be47baf1284488, type: 3}
+  meterSize: 1.4
+  meterGap: 0.1
+  meterClearance: 0.1
+  fuelColour: {r: 0.36, g: 0.85, b: 1, a: 1}
+  lowColour: {r: 1, g: 0.3, b: 0.22, a: 1}
+  coolingColour: {r: 0.55, g: 0.55, b: 0.6, a: 1}
+  thrustSound: {fileID: 11400000, guid: c302610e0a531ad4c83abb314740fceb, type: 2}

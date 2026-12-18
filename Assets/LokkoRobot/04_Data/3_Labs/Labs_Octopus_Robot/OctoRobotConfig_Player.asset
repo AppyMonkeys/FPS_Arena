@@ -1,0 +1,343 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0db8c9c3359f45c499e29ed106b14ce0, type: 3}
+  m_Name: OctoRobotConfig_Player
+  m_EditorClassIdentifier: 
+  _cheatPanelTab: Player Robot
+  _cheatPanelOrder: 1
+  _cheatPanelFields:
+  - maxGroundSpeed
+  - walkAnimationSpeedOnGround
+  - groundAcceleration
+  - groundBraking
+  - gravity
+  - jumpSpeed
+  - punchKnockbackScale
+  - hitsToKill
+  - knockbackSpeed
+  capsuleRadius: 3.5
+  capsuleHeight: 14.7
+  standOnLayers:
+    serializedVersion: 2
+    m_Bits: 4673
+  robotBodyLayers:
+    serializedVersion: 2
+    m_Bits: 2176
+  keepBodyOutOfWalls: 1
+  armsBendAtWalls: 1
+  armsBendAbove: 2.5
+  armLetGoTime: 0.4
+  armsKeepRoom: 1
+  backBendsAtWalls: 1
+  bodyOutOfWallsWhenKnockedBack: 1
+  bodyGap: 0.2
+  bodyShape:
+    slices:
+    - bottom: 0.33
+      top: 1.9
+      left: 6.78
+      right: 7.1
+      back: 6.73
+      front: 6.74
+    - bottom: 1.9
+      top: 3.47
+      left: 6.64
+      right: 6.91
+      back: 8.19
+      front: 6.89
+    - bottom: 3.47
+      top: 5.03
+      left: 6.13
+      right: 6.29
+      back: 8.44
+      front: 6.5
+    - bottom: 5.03
+      top: 6.6
+      left: 5.41
+      right: 5.21
+      back: 7.96
+      front: 4.34
+    - bottom: 6.6
+      top: 8.17
+      left: 5.51
+      right: 5.36
+      back: 5.01
+      front: 4.3
+    - bottom: 8.17
+      top: 9.73
+      left: 4.89
+      right: 4.81
+      back: 4.91
+      front: 3.45
+    - bottom: 9.73
+      top: 11.3
+      left: 6.26
+      right: 6.19
+      back: 3.06
+      front: 3.51
+    - bottom: 11.3
+      top: 12.87
+      left: 6.05
+      right: 6.17
+      back: 4.67
+      front: 3.6
+    - bottom: 12.87
+      top: 14.43
+      left: 5.83
+      right: 5.75
+      back: 4.81
+      front: 3.42
+    - bottom: 14.43
+      top: 16
+      left: 5.16
+      right: 4.6
+      back: 4.8
+      front: 2.47
+  settingsFor: 0
+  size: 12
+  maxGroundSpeed: 150
+  walkAnimationSpeedOnGround: 1
+  groundAcceleration: 20
+  groundBraking: 30
+  groundEaseTime: 0
+  maxAirSpeed: 16.5
+  airAcceleration: 44
+  airDeceleration: 16.5
+  airDrag: 0.1
+  turnSharpness: 12
+  turnInPlace: 0
+  turnInPlaceFrom: 45
+  turnAroundFrom: 135
+  turnInPlaceSpeed: 1
+  gravity: 440
+  jumpSpeed: 200
+  jumpBufferTime: 0.125
+  coyoteTime: 0.5
+  landingStopTime: 0.2
+  heldJumpSpeed: 1
+  climbReach: 1
+  jumpEffectsSize: 1
+  showLandingMarker: 1
+  animationSpeedChangeRate: 4
+  strides:
+  - clip: {fileID: 7400000, guid: 12642f9de76e39248b5403a773d4410e, type: 2}
+    groundSpeed: 12.39
+  - clip: {fileID: 7400000, guid: 2455e8c8031c0434280ee2d1a28520d9, type: 2}
+    groundSpeed: 27.66
+  - clip: {fileID: 7400000, guid: 74ccf954380f5fa4d9f739bddbe6042e, type: 2}
+    groundSpeed: 37.94
+  - clip: {fileID: 7400000, guid: ed0871dd9510ea5439b0f78b5a39a787, type: 2}
+    groundSpeed: 12.46
+  keepFeetOnGround: 1
+  waterSplashSize: 1
+  maxWaterSpeed: 80
+  walkAnimationSpeedInWater: 0.39
+  waterTimeScale: 0.5
+  waterTurnSpeed: 0.35
+  waterPunchSpeed: 0.35
+  swimBubblesSize: 1
+  limbBubbles: 1
+  limbBubblesFromSpeed: 3
+  punchBubbles: 30
+  bodyWakeBubbles: 3
+  bodyWakeFromSpeed: 2
+  ventBubbles: 10
+  footstepDust: 1
+  footstepDustSize: 1
+  punchBoxSize: {x: 8, y: 10, z: 9}
+  punchBoxCentreHeight: 6
+  punchContactMargin: 0.3
+  punchKnockbackScale: 1
+  aimAssistAngle: 40
+  aimAssistTurnSharpness: 20
+  aimAssistTime: 0.3
+  lungeDistance: 3
+  lungeTime: 0.12
+  minPunchHold: 0.1
+  punchBufferTime: 0.6
+  damageToCharacterOnFoot: 0.5
+  fishFlingSpeed: 8
+  fishBloodSize: 1
+  wholeBodyPunchUpTo: 0.15
+  wholeBodyPunchFade: 0.2
+  wallHitImpactSize: 0.6
+  wallHitStopLength: 0.338
+  wallHitRecoil: 3
+  wallHitRecoilTime: 0.25
+  punchFlashSize: 2.5
+  punchRingSize: 2.5
+  hitsToKill: 3
+  hitResetTime: 4
+  postHitInvulnerability: 0.5
+  blockedImpactSize: 0.5
+  blockedHitStopLength: 0.5
+  bodyFlashStrength: 1.5
+  bodyFlashDuration: 0.2
+  bodyFlashColor: {r: 1, g: 1, b: 1, a: 1}
+  staggerLockTime: 1
+  staggerRecoveryTime: 1
+  knockbackSpeed: 300
+  knockbackTime: 0.45
+  knockbackLift: 15
+  finishingKnockbackScale: 1.5
+  wallSlam: 1
+  wallSlamFromSpeed: 60
+  wallSlamImpactSize: 1
+  wallSlamStopLength: 0.5
+  wallSlamBounceAngle: 10
+  wallSlamBounceTime: 0.4
+  wallSlamRebound: 2
+  wallSlamReboundTime: 0.3
+  hitBlastSize: 5
+  hitBlastPoints: 1
+  flinchAngle: 12
+  flinchTime: 0.5
+  hitShakeAmount: 0.35
+  hitShakeAfterHitStop: 1
+  hitShakeTime: 0.35
+  hitShakeSpeed: 6
+  hitShakeRattle: 2
+  respawnsAfterDeath: 1
+  deathDuration: 0.85
+  respawnDelay: 3
+  respawnDuration: 1.1
+  deathSlamSize: 1
+  fallKillDepth: 800
+  fallDeathDuration: 0.8
+  fallDeathSize: 1
+  boardRadius: 4.5
+  boardHeightTolerance: 2
+  exitClearance: 4
+  cameraDistance: 52.6955
+  cameraHeightOffset: 16
+  cameraMaxDistance: 70
+  cameraBlendTime: 0.5
+  underwaterCameraDepth: 3
+  underwaterCameraTiltSpeed: 40
+  stompRadius: 3.5
+  landingSquashRadius: 10
+  crabScareRange: 90
+  crabCalmRange: 150
+  hammerKnockbackScale: 2
+  hammerHoldBlend: 0.25
+  dashOn: 1
+  dashSpeed: 6
+  dashTime: 0.685
+  dashSpeedAfter: 1
+  dashSteer: 180
+  dashCooldown: 1
+  dashesInAir: 1
+  dashLevelInAir: 1
+  dashKnockback: 2.5
+  dashLean: 12
+  dashPoseBlend: 0.08
+  dashCameraWiden: 6
+  dashCameraShake: 0.15
+  dashWallShake: 0.3
+  dashDustSize: 1
+  dashBoosterSize: 1
+  dashGroundSparksSize: 1
+  dashHitStop: 0.2
+  dashHitImpactSize: 1
+  dashHitFlash: 1
+  patrolSpeed: 0.2
+  chaseSpeed: 0.8
+  walkAnimationSpeed: 1
+  chaseAnimationSpeed: 1
+  waypointPause: 1.5
+  waypointReachDistance: 4
+  arriveEaseTime: 0
+  keepToNavMesh: 0
+  detectRange: 60
+  detectDelay: 1.5
+  chargeUpTime: 1.2
+  chargeUpEffectSize: 1
+  chargeUpGlowStrength: 0.45
+  chargeUpGlowColor: {r: 1, g: 0.32, b: 0.05, a: 1}
+  showChargeDangerCircle: 1
+  chaseDelayAfterBlast: 1
+  chargeBlastRadius: 15
+  chargeBlastSpeed: 140
+  chargeBlastLift: 30
+  chargeFarPushShare: 0.4
+  chargeRingSpeed: 150
+  chargeRingReach: 400
+  chargeRingHeight: 4
+  chargeRingPipeShake: 0.6
+  chargeRingPipeShakeTime: 0.8
+  chargeRingPipeShakeSpeed: 8
+  chargeBlastScreenStrength: 0.8
+  chargeBlastScreenDuration: 0.6
+  loseRange: 90
+  loseTime: 3
+  suspiciousTime: 5
+  suspiciousLookAngle: 40
+  suspiciousLookTime: 2.5
+  attackRange: 10
+  attackRangeMargin: 3
+  attackBurstTime: 1.2
+  attackRestTime: 0.8
+  stompKillRadius: 1.5
+  stompJumpDistance: 10
+  landingKillRadius: 0
+  stompBounceRadius: 5
+  stompBounceSpeed: 60
+  stompBounceLift: 15
+  showStompWave: 1
+  stompScreenEffectStrength: 0.7
+  stompScreenEffectDuration: 0.5
+  wallPunchMinHeight: 5
+  wallPunchKillRadius: 2
+  wallShakeOffSpeed: 30
+  wallShakeOffLift: 5
+  detectConeAngle: 360
+  nearDetectRange: 20
+  startSafeRadius: 0
+  showDetectionCone: 0
+  crowdSpacing: 22
+  surroundTarget: 1
+  findWayRound: 0
+  wayRoundGraph: {fileID: 0}
+  goWhereLastSeen: 0
+  leapOverPipes: 1
+  passOtherRobots: 0
+  passLookAhead: 3
+  passingGap: 0.85
+  makeWayAfter: 1.5
+  leapWindUpTime: 0.6
+  leapMaxDistance: 28
+  leapHeight: 4
+  leapAirTime: 1.25
+  leapRecoverTime: 0.75
+  leapLandingSkid: 1
+  leapBounceRadius: 10
+  leapImpactSize: 1
+  leapScreenEffectStrength: 0.8
+  leapScreenEffectRange: 350
+  leapSoundRange: 600
+  showLeapMarker: 1
+  leapDownLedges: 1
+  leapDownWhenWayLonger: 2
+  stompHopHeight: 2
+  cannonRestBetweenShots: 3
+  cannonBall: {fileID: 0}
+  cannonBallsPerShot: 1
+  cannonSpread: 17
+  cannonBallSize: 0.55
+  cannonLandAhead: 0.8
+  cannonArcHeight: 0.2
+  cannonFlightTime: 0.35
+  cannonRollSpeed: 1.5
+  cannonRollPast: 2
+  cannonKnockback: 1
+  cannonMuzzleBone: 10
+  cannonMuzzlePoint: {x: -0.012, y: 0.0477, z: 0.4961}

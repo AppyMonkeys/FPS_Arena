@@ -169,7 +169,7 @@ namespace KinematicCharacterController
         /// </summary>
         [SerializeField]
         [Tooltip("Radius of the Character Capsule")]
-        private float CapsuleRadius = 0.5f;
+        public float CapsuleRadius = 0.5f;
         /// <summary>
         /// Height of the character's capsule
         /// </summary>

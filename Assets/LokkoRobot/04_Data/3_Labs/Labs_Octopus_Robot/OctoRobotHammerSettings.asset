@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da5d70ffd90f6e04d96b01b156c0efaf, type: 3}
+  m_Name: OctoRobotHammerSettings
+  m_EditorClassIdentifier: 
+  _cheatPanelTab: Hammer
+  _cheatPanelOrder: 3
+  _cheatPanelFields:
+  - throwRange
+  arcMaterial: {fileID: 2100000, guid: 5da45ef34dd22ae40976fbd128d9eaa4, type: 2}
+  colour: {r: 0.42, g: 0.6, b: 1, a: 1}
+  otherColour: {r: 0.62, g: 0.42, b: 1, a: 1}
+  width: 1.6
+  jagged: 0.22
+  lasts: {x: 0.08, y: 0.18}
+  newShapeEvery: 0.035
+  idleRate: 12
+  idleBrightness: 1
+  idleSpan: {x: 0.3, y: 0.8}
+  idleSparks: 2
+  idleGlow: 0.3
+  swingRate: 30
+  swingBrightness: 1
+  swingSpan: {x: 0.4, y: 1.1}
+  swingForks: 1
+  swingGlow: 0.5
+  backRate: 24
+  back: {x: 0.03, y: 0.1}
+  chargeUp: 0.06
+  chargeDown: 0.4
+  showFromSpeed: 180
+  fullFromSpeed: 320
+  trailMaterial: {fileID: 2100000, guid: a2bdd5c79cab6a94192f82eb0dac1e28, type: 2}
+  trailColour:
+    serializedVersion: 2
+    key0: {r: 0.85, g: 0.92, b: 1, a: 0}
+    key1: {r: 0.5, g: 0.68, b: 1, a: 1}
+    key2: {r: 0.42, g: 0.5, b: 1, a: 0.75}
+    key3: {r: 0.55, g: 0.35, b: 1, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 13107
+    ctime2: 36044
+    ctime3: 65535
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 2621
+    atime2: 32768
+    atime3: 65535
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: -1
+    m_NumColorKeys: 4
+    m_NumAlphaKeys: 4
+  trailLifetime: 0.22
+  trailWidth: 1.4
+  trailTaper: 0.5
+  stepLength: 1.5
+  flightTrailLifetime: 0.6
+  twirlTrailLifetime: 0.6
+  sparksPrefab: {fileID: 3403285262505949375, guid: 6b15f99919355ad4297834d59b0168ea, type: 3}
+  sparksPerMetre: 1.8
+  sparkScatter: 50
+  sparkCarry: 0.15
+  slamBurstPrefab: {fileID: 8296266916274956799, guid: f77117a19e50d784186d1a0e30842056, type: 3}
+  slamBurstSize: 2.5
+  slamDust: 1
+  slamBolts: 14
+  slamBoltReach: 26
+  slamBoltWidth: 2
+  slamBoltLasts: 0.45
+  slamFlash: 0.8
+  slamFlashSize: 14
+  slamHitStop: 1.5
+  slamSound: {fileID: 11400000, guid: cb9aa3465dc9e48208406f84a2806077, type: 2}
+  slamTwirls: 2
+  ringReach: 140
+  ringSpreadTime: 1.2
+  ringGroundSearch: 6
+  ringLift: 0.4
+  ringMaterial: {fileID: 2100000, guid: d153d6e39c8ad8646946e81a9a1912e8, type: 2}
+  ringColour: {r: 0.03, g: 0.07, b: 0.32, a: 1}
+  ringOtherColour: {r: 0.1, g: 0.05, b: 0.3, a: 1}
+  ringBrightness: 1
+  ringWidth: 2.6
+  ringJagged: 0.16
+  ringForks: 2
+  ringPieceLength: 9
+  ringMostPieces: 36
+  ringEvery: 0.04
+  ringPieceLasts: 0.14
+  ringHitsRobots: 1
+  ringHitsUpDown: 8
+  layerEnds: {x: 40, y: 85}
+  innerLayerPush: 4.5
+  middleLayerPush: 3
+  outerLayerPush: 1
+  blockBounce: 2
+  blockBounceAtEdge: 0.3
+  blockBounceTime: 0.8
+  blockWobbles: 2.5
+  blockRaisedDipFirst: 1
+  blockCurrentLasts: 0.5
+  blockCurrentPieces: 3
+  blockCurrentDown: 0.35
+  blockCurrentWidth: 2
+  blockCurrentEvery: 0.06
+  zoomInToAim: 0
+  quickThrowCrosshairHeight: 0.58
+  aimZoom: 0.8
+  aimLookDecrease: 60
+  aimShoulder: {x: 14, y: 2}
+  aimMoveIn: 0
+  aimBlendIn: 0.2
+  aimBlendOut: 0.25
+  crosshairPrefab: {fileID: 5252857988421990087, guid: b42abe6f1bd6778418314d9309d17cb2, type: 3}
+  crosshairSize: 52
+  crosshairRingWidth: 2.5
+  crosshairDotSize: 5
+  crosshairColour: {r: 1, g: 1, b: 1, a: 1}
+  crosshairEnemyColour: {r: 1, g: 0.15, b: 0.1, a: 1}
+  aimAssist: 1
+  aimAssistArea: 110
+  aimAssistRange: 1
+  aimAssistSlideTime: 0.08
+  showAimAssistArea: 0
+  throwRange: 140
+  throwSpeedOut: 190
+  throwSpin: 3
+  throwSpinStyle: 2
+  throwSpeedBack: 190
+  throwArc: 0.184
+  throwArcUpwards: 0.155
+  throwKnockback: 6
+  throwHitStop: 1
+  throwBurstSize: 1.5
+  throwHitsOnWayBack: 1
